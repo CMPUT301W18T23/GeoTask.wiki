@@ -1,4 +1,4 @@
-**Terminology:**
+# **Terminology:**
 * Task Provider: User who wishes to complete a listed Task 
 * Task Requester: User who needs a Task completed 
 * System Administrator: User responsible for upkeep and management of GeoTask app
