@@ -7,7 +7,8 @@
 * Username: Unique name pertaining to the users. Same for both provider and requester.
 * Contact information: Information such as phone number, email for a User
 * Task Description: Description of Task’s specifications to be viewed by Task Providers
-**Status:**
+
+# **Status:**
 * Requested: A Task has been created but holds no current bids.
 * Bidded: One or more Task Providers has bidded on a Task.
 * Accepted: The Requester has accepted a bid from a Provider and the Provider is currently in the process of fulfilling the requested Task.
