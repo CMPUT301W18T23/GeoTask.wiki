@@ -27,6 +27,6 @@
 * Completed: The Provider has completed the Task.
 * Declined: Task Provider’s request to do a Task has been declined by the Task Requester 
 
-# **License: **
+# **License:**
 [APACHE 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 
