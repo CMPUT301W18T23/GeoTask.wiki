@@ -1,1 +1,1 @@
-![](https://ibb.co/b9y9vn)Welcome to the GeoTask wiki!
+https://github.com/CMPUT301W18T23/GeoTask/blob/master/project2/Project2_UI.png
