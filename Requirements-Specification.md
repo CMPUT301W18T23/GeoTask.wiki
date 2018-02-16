@@ -49,7 +49,7 @@ A requester wants to request a task, giving it a description, and optionally a l
 3. User cancels their entry.
 
 ##### Scheduled Release Date
-Week 3 (Mar. 5 - Mar. 11)
+[Week 3 (Mar. 5 - Mar. 11)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (1.c) (ViewMyTasksAsRequester)
@@ -75,7 +75,7 @@ As a requester, I want to view a list of my Tasks, to see the Title, Status, Bid
 4. The users filtered requested Task are then shown to the User.
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 
 ***
 
@@ -103,7 +103,7 @@ As a requester, I would like to delete a task that I have requested.
 4. the task remains as it was before the trigger
 
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 
 ***
 
@@ -127,7 +127,7 @@ As a User, I would like to logout.
 N/A
 
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (1.f) (ViewAllAvailableTasks)
@@ -149,7 +149,7 @@ A User wishes to view all of the tasks (requested, bidded, accepted by him/her, 
 2. The user is presented with the list
 
 ##### Scheduled Release Date
-Week 3 (Mar. 5 - Mar. 11)
+[Week 3 (Mar. 5 - Mar. 11)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (1.g) ViewAllMapTasks
@@ -176,7 +176,7 @@ As a user, I want to view all tasks based on geolocation.
 5. The map with tasks is displayed
 
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 
 ***
 # (2) - Task Interactions
@@ -199,7 +199,7 @@ As a user, I want to view details of a task: title, description, status, lowest 
 N/A
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (2.b) (EditTaskDetail)
@@ -227,7 +227,7 @@ As a task requester, I want to edit the details for any one of my tasks.
 6. Return to step 3
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 # (3) - User Profile Interactions
@@ -256,7 +256,7 @@ As a user, I would like to create an account to use GeoTask. I would like to pro
 6. User decides to hit cancel button
 
 ##### Scheduled Release Date
-Week 3 (Mar. 5 - Mar. 11)
+[Week 3 (Mar. 5 - Mar. 11)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (3.b) (EditProfile)
@@ -281,7 +281,7 @@ As a user, I want to view and edit details on my profile
 4. The user is returned to the page of profile details and the old data persists
 
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (3.c) (ViewAnotherProfile)
@@ -303,7 +303,7 @@ A User wants to view another person’s profile.
 N/A
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 # (4) - Searching Interactions
 ## (4.a) (Search)
@@ -329,7 +329,7 @@ A User wants to add filters to the list of tasks to view tasks more specifically
 5. The user decides to cancel
 6. The user returns to view the list which has not changed
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 
 ***
 
@@ -354,7 +354,7 @@ A User wants to filter the list of tasks by distance from them.
 4. The user decides to cancel
 5. The user returns to view the list which has not changed
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 
 ***
 # (5) - Task Bidding Interactions
@@ -384,7 +384,7 @@ As a task provider, I want to make a bid on a given task with status: requested 
 6. Return to step 3
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 
 ***
 
@@ -406,7 +406,7 @@ A Provider wants to view tasks that they have bidded on.
 N/A
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 
 ***
 
@@ -433,7 +433,7 @@ A Requester wants to view tasks that they have bidded on.
 5. The list remains a list of only requests made by the requester (not necessarily bidded on).
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 
 ***
 
@@ -457,7 +457,7 @@ As a task requester, I want to view the bids on one of my tasks
 3. The user hits the back button
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
  
 ***
 
@@ -484,7 +484,7 @@ As a task requester, I want to accept a bid on one of my tasks
 5.The task is now assigned to the task provider and the state of the task has changed to accepted
 
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (5.f) (DeclineBid)
@@ -507,7 +507,7 @@ Week 9 (Apr. 16 - Apr. 22)
 n/a
 
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 # (6) - Task Assignment Interactions
 ## (6.a) (ViewMyAcceptedTasksAsProvider)
@@ -534,7 +534,7 @@ As a task provider, I want to view a list of tasks I am assigned to
 Skip step 3.
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (6.b) (ViewMyAssignedTasksAsRequesters)
@@ -556,7 +556,7 @@ As a Task Requester, I want to view a list of my tasks with status assigned
 4. The task requester may filter the options which will alter the search results
 
 ##### Scheduled Release Date
-Week 6 (Mar. 26 - Apr. 01)
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 # (7) - Task Completion Interactions
 ## (7.a) (ChangeStatusComplete)
@@ -580,7 +580,7 @@ As a Task requester, i want to change one of my accepted tasks status to complet
 ##### Alternate Flows
 N/A
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (7.b) (ChangeStatusNotComplete)
@@ -603,5 +603,5 @@ As a task requester, i want to change one of my accepted tasks back to bidding
 ##### Alternate Flows
 N/A
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
