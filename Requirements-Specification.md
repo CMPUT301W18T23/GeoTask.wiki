@@ -21,6 +21,8 @@ As a GeoTask User I want to access my information by providing an authenticating
 5. Proper error prompt is shown
 6. Return to step 3
 
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
 ***
 
 ## (1.b) (RequestNew)
@@ -46,6 +48,8 @@ A requester wants to request a task, giving it a description, and optionally a l
 ###### [case cancel entry]
 3. User cancels their entry.
 
+##### Scheduled Release Date
+Week 3 (Mar. 5 - Mar. 11)
 ***
 
 ## (1.c) (ViewMyTasksAsRequester)
@@ -69,6 +73,9 @@ As a requester, I want to view a list of my Tasks, to see the Title, Status, Bid
 2. User then selects on the filter option. 
 3. User then selects on the Task Requester option.  
 4. The users filtered requested Task are then shown to the User.
+
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
 
 ***
 
@@ -95,6 +102,9 @@ As a requester, I would like to delete a task that I have requested.
 3. The user selects no
 4. the task remains as it was before the trigger
 
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
+
 ***
 
 ## (1.e) (Logout )
@@ -116,9 +126,11 @@ As a User, I would like to logout.
 ##### Alternate Flows
 N/A
 
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
 ***
 
-## (1.f) (ViewAllTasks)
+## (1.f) (ViewAllAvailableTasks)
 ##### Use Case Description
 A User wishes to view all of the tasks (requested, bidded, accepted by him/her, or completed for him/her).
 
@@ -136,6 +148,8 @@ A User wishes to view all of the tasks (requested, bidded, accepted by him/her, 
 1. The user is viewing some other activity and selects the “all tasks” option
 2. The user is presented with the list
 
+##### Scheduled Release Date
+Week 3 (Mar. 5 - Mar. 11)
 ***
 
 ## (1.g) ViewAllMapTasks
@@ -161,6 +175,9 @@ As a user, I want to view all tasks based on geolocation.
 4. User applies filters
 5. The map with tasks is displayed
 
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
+
 ***
 # (2) - Task Interactions
 ## (2.a) (ViewTaskDetail)
@@ -181,6 +198,8 @@ As a user, I want to view details of a task: title, description, status, lowest 
 ##### Alternate Flows
 N/A
 
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
 ***
 
 ## (2.b) (EditTaskDetail)
@@ -207,6 +226,8 @@ As a task requester, I want to edit the details for any one of my tasks.
 5. A prompt is shown to the user
 6. Return to step 3
 
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
 ***
 
 # (3) - User Profile Interactions
@@ -234,6 +255,8 @@ As a user, I would like to create an account to use GeoTask. I would like to pro
 ###### [case cancel creation]
 6. User decides to hit cancel button
 
+##### Scheduled Release Date
+Week 3 (Mar. 5 - Mar. 11)
 ***
 
 ## (3.b) (EditProfile)
@@ -257,6 +280,8 @@ As a user, I want to view and edit details on my profile
 3. User selects cancel and the changes are then not saved to the server 
 4. The user is returned to the page of profile details and the old data persists
 
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
 ***
 
 ## (3.c) (ViewAnotherProfile)
@@ -277,6 +302,8 @@ A User wants to view another person’s profile.
 ##### Alternate Flows
 N/A
 
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
 ***
 # (4) - Searching Interactions
 ## (4.a) (Search)
@@ -301,6 +328,8 @@ A User wants to add filters to the list of tasks to view tasks more specifically
 ###### [case cancel filters]
 5. The user decides to cancel
 6. The user returns to view the list which has not changed
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
 
 ***
 
@@ -324,6 +353,8 @@ A User wants to filter the list of tasks by distance from them.
 ###### [case cancel filter]
 4. The user decides to cancel
 5. The user returns to view the list which has not changed
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
 
 ***
 # (5) - Task Bidding Interactions
@@ -352,6 +383,9 @@ As a task provider, I want to make a bid on a given task with status: requested 
 5. A prompt is shown
 6. Return to step 3
 
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
+
 ***
 
 ## (5.b) (ViewMyBiddedTasks)
@@ -370,6 +404,9 @@ A Provider wants to view tasks that they have bidded on.
 2. The list now displays only the tasks which have been bidded on by the provider
 ##### Alternate Flows
 N/A
+
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
 
 ***
 
@@ -395,6 +432,9 @@ A Requester wants to view tasks that they have bidded on.
 4. The requester decides to cancel the search after going into requester view. They do not apply any filter or cancel a filter.
 5. The list remains a list of only requests made by the requester (not necessarily bidded on).
 
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
+
 ***
 
 ## (5.d) (ViewBidsOnTask)
@@ -415,6 +455,9 @@ As a task requester, I want to view the bids on one of my tasks
 ##### Alternate Flows
 ###### [case return to list]
 3. The user hits the back button
+
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
  
 ***
 
@@ -440,6 +483,8 @@ As a task requester, I want to accept a bid on one of my tasks
 4. The user clicks on another provider
 5.The task is now assigned to the task provider and the state of the task has changed to accepted
 
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
 ***
 
 ## (5.f) (DeclineBid)
@@ -461,6 +506,8 @@ As a task requester, I want to accept a bid on one of my tasks
 ##### Alternate Flows
 n/a
 
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
 ***
 # (6) - Task Assignment Interactions
 ## (6.a) (ViewMyAcceptedTasksAsProvider)
@@ -486,6 +533,8 @@ As a task provider, I want to view a list of tasks I am assigned to
 ###### [case #nofilter]
 Skip step 3.
 
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
 ***
 
 ## (6.b) (ViewMyAssignedTasksAsRequesters)
@@ -506,6 +555,8 @@ As a Task Requester, I want to view a list of my tasks with status assigned
 ##### Alternate Flows
 4. The task requester may filter the options which will alter the search results
 
+##### Scheduled Release Date
+Week 6 (Mar. 26 - Apr. 01)
 ***
 # (7) - Task Completion Interactions
 ## (7.a) (ChangeStatusComplete)
@@ -528,7 +579,8 @@ As a Task requester, i want to change one of my accepted tasks status to complet
 5. The task will now be shown to be completed
 ##### Alternate Flows
 N/A
-
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
 ***
 
 ## (7.b) (ChangeStatusNotComplete)
@@ -550,5 +602,6 @@ As a task requester, i want to change one of my accepted tasks back to bidding
 5. The task will now be shown to be bidding
 ##### Alternate Flows
 N/A
-
+##### Scheduled Release Date
+Week 9 (Apr. 16 - Apr. 22)
 ***
