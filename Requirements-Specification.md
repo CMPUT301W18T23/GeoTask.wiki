@@ -16,9 +16,15 @@ User is accessing the app from his/her profile.
 User opens app
 
 ##### Basic Flow
-User Opens the app, Enters Login information wIth username and password, and authenticate with the server
+1. User Opens the app
+2. User enters Login information with username and password
+3. Data is authenticated with the server
+4. User login is valid and proceeds to access the app
 ##### Alternate Flows
-N/A
+###### [case invalid input]
+4. User login is invalid
+5. Proper error prompt is shown
+6. Return to step 3
 
 ***
 
@@ -30,7 +36,7 @@ A requester wants to request a task, giving it a description, and optionally a l
 Task Requester
 
 ##### Preconditions
-Task requester has task details to post and is in any task list view mode.
+Task requester has task details to post and is in _any_ task list view mode.
 
 ##### Postconditions
 The task that the requester inputs is now in the list of tasks that everyone can see in their all menu.
@@ -39,10 +45,16 @@ The task that the requester inputs is now in the list of tasks that everyone can
 Task requester selects the “Request New” option.
 
 ##### Basic Flow
-User selects the “Request New” option, enters task information, and confirms the task entry.
+1. User selects the “Request New” option
+2. User enters task information
+3. User confirms the task entry.
 
 ##### Alternate Flows
-User selects “Request New” option and cancels their entry.
+###### [case doesn't confirm]
+3. User does not confirm task entry
+4. Return to step 2
+###### [case cancel entry]
+3. User cancels their entry.
 
 ***
 
@@ -54,7 +66,7 @@ As a requester, I want to view a list of my Tasks, to see the Title, Status, Bid
 Task Requester
 
 ##### Preconditions
-User must be logged in
+User must be logged in and is on the main screen.
 
 ##### Postconditions
 User is viewing List of Assigned Tasks 
@@ -63,10 +75,15 @@ User is viewing List of Assigned Tasks
 User selects on Task Requester view
 
 ##### Basic Flow
-User selects from the list of options. User then selects on the Task Requester option.  The users requested Task are then shown to the User. 
+1. User selects from the list of options
+2. User then selects on the Task Requester option. 
+3. The users requested Task are then shown to the User. 
 
 ##### Alternate Flows
-User selects on the list of options. User then selects on the filter option. User then selects on the Task Requester option.  The users filtered requested Task are then shown to the User.
+###### [case filter results]
+2. User then selects on the filter option. 
+3. User then selects on the Task Requester option.  
+4. The users filtered requested Task are then shown to the User.
 
 ***
 
@@ -78,7 +95,7 @@ As a requester, I would like to delete a task that I have requested.
 Task Requester
 
 ##### Preconditions
-A requester must be selecting a task that they have previously requested, and wish to delete it.
+A requester must be selecting a task that they have previously requested, and wish to delete it. The user is currently viewing a detailed view of a task.
 
 ##### Postconditions
 The selected task must be removed from the list of tasks.
@@ -87,10 +104,15 @@ The selected task must be removed from the list of tasks.
 The delete option was selected by the requester.
 
 ##### Basic Flow
-The requester selects the delete option, they are prompted with a “yes/no”, they select yes, and the task is deleted.
+1. The requester selects the delete option
+2. The requester is prompted with a “yes/no”
+3. The user selects yes
+4. The task is deleted
 
 ##### Alternate Flows
-The requester decides not to delete, so they select no when prompted, and the task remains as it was before the trigger.
+###### [case no deletion]
+3. The user selects no
+4. the task remains as it was before the trigger
 
 ***
 
@@ -108,11 +130,11 @@ User is Logged in
 User is on the Login Page 
 
 ##### Trigger
-User Clicks on Dropdown menu
-User Clicks on logout button
+User Clicks on Dropdown menu then user Clicks on logout button
 
 ##### Basic Flow
-User wishes to logout. User selects from the list of options, then selects the logout option. User is then directed to the login option
+1. From the menu, the user selects the logout option
+2. User is logged out then directed to the login option
 
 ##### Alternate Flows
 N/A
@@ -136,10 +158,12 @@ The user is viewing a list of all tasks.
 Either the user logs in or the user selects the “all tasks” option.
 
 ##### Basic Flow
-The user logs in and is presented with this list. Or the user is viewing some other activity and selects the “all tasks” option.
+1. The user logs in and is presented with this list. 
 
 ##### Alternate Flows
-N/A
+###### [case from filter]
+1. The user is viewing some other activity and selects the “all tasks” option
+2. The user is presented with the list
 
 ***
 
@@ -151,8 +175,7 @@ As a user, I want to view all tasks based on geolocation.
 End User
 
 ##### Preconditions
-User is logged in. 
-User in on main page
+User in on main page menu
 
 ##### Postconditions
 User is viewing all tasks on the map
@@ -161,10 +184,16 @@ User is viewing all tasks on the map
 User selects mapview
 
 ##### Basic Flow
-User selects on the list of options. User then selects on the mapview option. The map with all tasks is displayed
+1. User is in the list of options
+2. User then selects on the mapview option
+3. The map with all tasks is displayed
 
 ##### Alternate Flows
-the user may use a filter which will change the search results. 
+###### [case from search filter]
+2. User selects filter option
+3. User then selects on the mapview option
+4. User applies filters
+5. The map with tasks is displayed
 
 ***
 # (2) - Task Interactions
@@ -176,16 +205,17 @@ As a user, I want to view details of a task: title, description, status, lowest 
 User
 
 ##### Preconditions
-A user must be logged in and  viewing the task list
+A user must be logged in and viewing the task list
 
 ##### Postconditions
-N/A
+User is viewing details of a task
 
 ##### Trigger
 User selects a task from the task list
 
 ##### Basic Flow
-User wishes to view a task. User selects a task from the task list, and is then brought to the page for the selected task.
+1. User selects a task from the task list
+2. User is then brought to the page for the selected task
 
 ##### Alternate Flows
 N/A
@@ -200,7 +230,7 @@ As a user, I would like to create an account to use GeoTask. I would like to pro
 End User
 
 ##### Preconditions
-User does not have an account
+User does not have an account and is on login screen
 
 ##### Postconditions
 User is directed to the main page
@@ -209,11 +239,18 @@ User is directed to the main page
 User selects create account
 
 ##### Basic Flow
-User selects Create a new account option in the start screen. User then enters a unique username, and provides contact information and the user provides a password. The user information is then verified, and an account is created. 
+1. User selects Create a new account option in the start screen
+2. User then enters a unique username, and provides contact information and the user provides a password
+4. The user information is then verified
+5. User input is valid
+6. The account is created
 
 ##### Alternate Flows
-User does not enter a unique username. 
-User decides to hit cancel button
+###### [case invalid input]
+5. User input is not valid
+6. Return to step 2.
+###### [case cancel creation]
+6. User decides to hit cancel button
 
 ***
 
@@ -225,7 +262,7 @@ As a user, I want to view and edit details on my profile
 User
 
 ##### Preconditions
-A user must be logged in
+A user must be logged in and is viewing the menu
 
 ##### Postconditions
 Changes made to profile should be saved to the server
@@ -234,10 +271,15 @@ Changes made to profile should be saved to the server
 User selects ‘Profile’ from the menu
 
 ##### Basic Flow
-User wishes to edit their profile. User selects profile from the menu and is taken to a page where they can view profile details. The user selects then selects edit and is taken to a page where they can edit details of their profile. The user then selects save to save data to the server.
+1. User selects profile from the menu and is taken to a page where they can view profile details
+2. The user selects then selects edit and is taken to a page where they can edit details of their profile
+3. The user then selects save to save data to the server
+4. The user is returned to the page of profile details
 
 ##### Alternate Flows
-[optional] User does the above, but instead of selecting save, they select cancel. The changes are then not saved to the server.
+###### [case user retracts changes]
+3. User selects cancel and the changes are then not saved to the server 
+4. The user is returned to the page of profile details and the old data persists
 
 ***
 
@@ -249,7 +291,7 @@ A User wants to view another person’s profile.
 User
 
 ##### Preconditions
-The User is viewing a task of any kind.
+The User is viewing a task of _any_ kind.
 
 ##### Postconditions
 The user is viewing the profile they select.
@@ -258,7 +300,9 @@ The user is viewing the profile they select.
 The user clicks on the name of another user.
 
 ##### Basic Flow
-The user is viewing a task and either selects the requester name or selects a bidder’s name from a list of bids.
+1. The user is viewing a task 
+2. selects the requester name _or_ selects a bidder’s name from a list of bids
+3. The user is now viewing the profile of the selected user
 
 ##### Alternate Flows
 N/A
@@ -282,10 +326,17 @@ The user is viewing the list of tasks where the tasks contain all the keywords a
 The user selects the “filters” option.
 
 ##### Basic Flow
-The user is viewing the task list, selects the filters option, enters they keywords they wish to filter the list for, and selects a status to filter for, then applies the filter. The list is now displayed with the correct filter.
+1. The user is viewing the task list
+2. The user selects the filters option
+3. The user enters they keywords they wish to filter the list for
+4. The user and selects a status to filter for
+5. The user applies the filter
+6. The user is given a view of the list displayed with the correct filter
 
 ##### Alternate Flows
-The user is in the process of applying a filter and decides to cancel, the user hits back and the list remains as it was before the filter.
+###### [case cancel filters]
+5. The user decides to cancel
+6. The user returns to view the list which has not changed
 
 ***
 
@@ -301,9 +352,15 @@ The user is viewing the list of tasks where the tasks have less or equal distanc
 ##### Trigger
 The user selects the “filters” option.
 ##### Basic Flow
-The user is viewing the task list, selects the filters option, enters the range they wish to filter for, then applies the filter. The list is now displayed with the correct filter.
+1. The user is viewing the task list
+2. The user selects the filters option
+3. The user enters the range they wish to filter for
+4. The user applies the filter
+5. The list is now displayed with the correct filter to the user
 ##### Alternate Flows
-The user is in the process of applying a filter and decides to cancel, the user hits back and the list remains as it was before the filter.
+###### [case cancel filter]
+4. The user decides to cancel
+5. The user returns to view the list which has not changed
 
 ***
 # (5) - Task Bidding Interactions
@@ -319,18 +376,18 @@ A notification is sent to the requester, the task appears in the providers list
 ##### Trigger
 The user chooses to add bid
 ##### Basic Flow
-The user chooses to add bid
-The user is given a prompt to enter information (amount, optional description)
-User enters  information
-Information valid
-Internal information is updated
-Return to main screen
+1. The user chooses to add bid
+2. The user is given a prompt to enter information (amount, optional description...)
+3. User enters information
+4. Information is valided
+5. Internal information is updated
+6. User is returned to main screen
 
 ##### Alternate Flows
-[optional]
-4. User enters invalid info
+###### [case invalid input]
+4. Information is invalid
 5. A prompt is shown
-6. Return to 3
+6. Return to step 3
 
 ***
 
@@ -346,7 +403,8 @@ The provider is viewing the list of tasks which they have previously bidded on.
 ##### Trigger
 The user selects the “provider view” option.
 ##### Basic Flow
-The provider is viewing the task list and selects the provider view option. The list now displays only the tasks which have been bidded on by the provider.
+1. The provider is viewing the task list and selects the provider view option
+2. The list now displays only the tasks which have been bidded on by the provider
 ##### Alternate Flows
 N/A
 
@@ -364,9 +422,15 @@ The requester is viewing the list of tasks which they have requested and have be
 ##### Trigger
 The user selects the “requester view” option and applies the filter for status = bidded.
 ##### Basic Flow
-The requester is viewing the task list and selects the requester view option. The list now displays only the tasks which have been requested by the requester, then he/she selects “filters” and applies the filter for status = bidded. The list now displays only the requesters tasks which have been bidded on.
+1. The requester is viewing the task list and selects the requester view option
+2. The list now displays only the tasks which have been requested by the requester
+3. The user then selects “filters” 
+4. The user applies the filter for status = bidded
+5. The list now displays only the requesters tasks which have been bidded on
 ##### Alternate Flows
-The requester decides to cancel the search after going into requester view. They do not apply any filter or cancel a filter and the list remains a list of only requests made by the requester (not necessarily bidded on).
+###### [case cancel filters]
+4. The requester decides to cancel the search after going into requester view. They do not apply any filter or cancel a filter.
+5. The list remains a list of only requests made by the requester (not necessarily bidded on).
 
 ***
 
@@ -383,11 +447,12 @@ The requester is presented with a list of bids on the task that was selected.
 ##### Trigger
 The user has clicked on the “Bid List” option
 ##### Basic Flow
-The user clicks on bid list
-The list of bidders is shown
+1. The user clicks on bid list
+2. The list of bidders is shown
 
 ##### Alternate Flows
-[optional] 3. The user hits the back button
+###### [case return to list]
+3. The user hits the back button
  
 ***
 
@@ -404,15 +469,15 @@ The task appears in the task providers task list
 ##### Trigger
 The user has clicked on a bid
 ##### Basic Flow
-The user clicks on bid
-a  prompt appears
-The user accepts bid
-The task is now assigned to the task provider and the state of the task has changed to accepted
+1. The user clicks on bid
+2. A prompt appears to the user
+3. The user accepts bid
+4. The task is now assigned to the task provider and the state of the task has changed to accepted
 ##### Alternate Flows
-[optional] 
+###### [case decline bid, select other]
 3. The user declines
 4. The user clicks on another provider
-5.The task is not assigned to the task provider and the state of the task has changed to accepted
+5.The task is now assigned to the task provider and the state of the task has changed to accepted
 
 ***
 
@@ -428,9 +493,9 @@ The bid no longer appears in the bid list
 ##### Trigger
 The user has clicked on a bid
 ##### Basic Flow
-The user clicks on bid
-a  prompt appears
-The bid no longer appears in the list of bids
+1. The user clicks on bid
+2. A prompt appears to the user
+3. The bid no longer appears in the list of bids
 ##### Alternate Flows
 n/a
 
@@ -443,15 +508,20 @@ As a task provider, I want to view a list of tasks I am assigned to
 Task Provider
 ##### Preconditions
 User user is logged in. 
-User has a filter selected for showing only active tasks
+User has a filter selected for showing only active tasks and is viewing the list
 ##### Postconditions
 User is viewing active tasks
 ##### Trigger
 User selects Task Performer from  list of options after having a filter that only shows active tasks applied
 ##### Basic Flow
-User selects from the list of options. User then selects on the filter option. THe user selections the active option. The user then selects on the Task performer option in the list of options. The task performers active jobs are then shown
+1. User selects from the list of options
+2. User then selects on the filter option
+3. The user selections the active option
+4. The user then selects on the Task provider option in the list of options
+5. The task performers active jobs are then shown
 ##### Alternate Flows
-Task performer may forget to filter tasks and would list all tasks, bids and previous jobs by the task performer
+###### [case #nofilter]
+Skip step 3.
 
 ***
 
@@ -461,16 +531,18 @@ As a Task Requester, I want to view a list of my tasks with status assigned
 ##### Primary Actor
 Task Requester
 ##### Preconditions
-User is on main section
+User is on main screen
 User is logged in
 ##### Postconditions
 What postconditions must be met after this use case has ended
 ##### Trigger
 What event triggers this use case
 ##### Basic Flow
-User selects from the list of options. User then selects on the request view option. The task requesters tasks will be shown. 
+1. User selects from the list of options
+2. User then selects on the requester view option
+3. The task requesters tasks will be shown
 ##### Alternate Flows
-The task requester may filter the options which will alter the search results
+4. The task requester may filter the options which will alter the search results
 
 ***
 # (7) - Task Completion Interactions
@@ -487,7 +559,11 @@ Task requesters task will be changed status to completed
 ##### Trigger
 Task requester selects edit option and changes status to completed
 ##### Basic Flow
-User selects on the list of options. User then selects on the task requester option. The user selects the task they wish to update to completed. The user then edits the task to completed. The task will now be shown to be completed.
+1. User selects on the list of options
+2. User then selects on the task requester option
+3. The user selects the task they wish to update to completed
+4 The user then edits the task to completed
+5. The task will now be shown to be completed
 ##### Alternate Flows
 N/A
 
@@ -506,7 +582,11 @@ Task requesters task will be changed status to bidding
 ##### Trigger
 Task requester selects edit option and changes status to bidding
 ##### Basic Flow
-User selects on the list of options. User then selects on the task requester option. The user selects the task they wish to update to bidding. The user then edits the task to bidding. The task will now be shown to be bidding.
+1. User selects on the list of options
+2. User then selects on the task requester option
+3. The user selects the task they wish to update to bidding
+4. The user then edits the task to bidding
+5. The task will now be shown to be bidding
 ##### Alternate Flows
 N/A
 
