@@ -3,17 +3,12 @@
 ##### Use Case Description
 As a GeoTask User I want to access my information by providing an authenticating factor. 
 
-##### Primary Actor
-User
-
-##### Preconditions
-The user has an account.
-
-##### Postconditions
-User is accessing the app from his/her profile.
-
-##### Trigger
-User opens app
+| | |
+| - |:- |
+| Primary Actor | User | 
+| Preconditions | The user has an account |
+| Postconditions | User is accessing the app from his/her profile |
+| Trigger | User opens app |
 
 ##### Basic Flow
 1. User Opens the app
@@ -32,17 +27,12 @@ User opens app
 ##### Use Case Description
 A requester wants to request a task, giving it a description, and optionally a location and photographs. It’s status is initially “requested”
 
-##### Primary Actor
-Task Requester
-
-##### Preconditions
-Task requester has task details to post and is in _any_ task list view mode.
-
-##### Postconditions
-The task that the requester inputs is now in the list of tasks that everyone can see in their all menu.
-
-##### Trigger
-Task requester selects the “Request New” option.
+| | |
+| - |:- |
+| Primary Actor | Task Requester |
+| Preconditions | Task requester has task details to post and is in _any_ task list view mode |
+| Postconditions | The task that the requester inputs is now in the list of tasks that everyone can see in their all menu |
+| Trigger | Task requester selects the “Request New” option |
 
 ##### Basic Flow
 1. User selects the “Request New” option
@@ -62,17 +52,12 @@ Task requester selects the “Request New” option.
 ##### Use Case Description
 As a requester, I want to view a list of my Tasks, to see the Title, Status, Bid, Description, and Photographs 
 
-##### Primary Actor
-Task Requester
-
-##### Preconditions
-User must be logged in and is on the main screen.
-
-##### Postconditions
-User is viewing List of Assigned Tasks 
-
-##### Trigger
-User selects on Task Requester view
+| | |
+| - |:- |
+| Primary Actor | Task Requester |
+| Preconditions | User must be logged in and is on the main screen |
+| Postconditions | User is viewing List of Assigned Tasks |
+| Trigger | User selects on Task Requester view |
 
 ##### Basic Flow
 1. User selects from the list of options
@@ -92,17 +77,12 @@ User selects on Task Requester view
 ##### Use Case Description
 As a requester, I would like to delete a task that I have requested.
 
-##### Primary Actor
-Task Requester
-
-##### Preconditions
-A requester must be selecting a task that they have previously requested, and wish to delete it. The user is currently viewing a detailed view of a task.
-
-##### Postconditions
-The selected task must be removed from the list of tasks.
-
-##### Trigger
-The delete option was selected by the requester.
+| | |
+| - |:- |
+| Primary Actor | Task Requester |
+| Preconditions | A requester must be selecting a task that they have previously requested, and wish to delete it. The user is currently viewing a detailed view of a task |
+| Postconditions | The selected task must be removed from the list of tasks |
+| Trigger | The delete option was selected by the requester |
 
 ##### Basic Flow
 1. The requester selects the delete option
@@ -121,17 +101,13 @@ The delete option was selected by the requester.
 ##### Use Case Description
 As a User, I would like to logout.
 
-##### Primary Actor
-End User
+| | |
+| - |:- |
+| Primary Actor | End User |
+| Preconditions | User is Logged in |
+| Postconditions | User is on the Login Page  |
+| Trigger | User Clicks on Dropdown menu then user Clicks on logout button |
 
-##### Preconditions
-User is Logged in
-
-##### Postconditions
-User is on the Login Page 
-
-##### Trigger
-User Clicks on Dropdown menu then user Clicks on logout button
 
 ##### Basic Flow
 1. From the menu, the user selects the logout option
@@ -146,18 +122,12 @@ N/A
 ##### Use Case Description
 A User wishes to view all of the tasks (requested, bidded, accepted by him/her, or completed for him/her).
 
-##### Primary Actor
-User
-
-##### Preconditions
-The user is logged in.
-
-##### Postconditions
-The user is viewing a list of all tasks.
-
-##### Trigger
-Either the user logs in or the user selects the “all tasks” option.
-
+| | |
+| - |:- |
+| Primary Actor | User |
+| Preconditions | The user is logged in. |
+| Postconditions | The user is viewing a list of all tasks. |
+| Trigger | Either the user logs in or the user selects the “all tasks” option. |
 ##### Basic Flow
 1. The user logs in and is presented with this list. 
 
@@ -173,18 +143,12 @@ Either the user logs in or the user selects the “all tasks” option.
 ##### Use Case Description
 As a user, I want to view all tasks based on geolocation. 
 
-##### Primary Actor
-End User
-
-##### Preconditions
-User in on main page menu
-
-##### Postconditions
-User is viewing all tasks on the map
-
-##### Trigger
-User selects mapview
-
+| | |
+| - |:- |
+| Primary Actor | End User |
+| Preconditions | User in on main page menu |
+| Postconditions | User is viewing all tasks on the map |
+| Trigger | User selects mapview |
 ##### Basic Flow
 1. User is in the list of options
 2. User then selects on the mapview option
@@ -204,18 +168,12 @@ User selects mapview
 ##### Use Case Description
 As a user, I want to view details of a task: title, description, status, lowest bid, location, photographs, requester, ...
 
-##### Primary Actor
-User
-
-##### Preconditions
-A user must be logged in and viewing the task list
-
-##### Postconditions
-User is viewing details of a task
-
-##### Trigger
-User selects a task from the task list
-
+| | |
+| - |:- |
+| Primary Actor | User |
+| Preconditions | A user must be logged in and viewing the task list |
+| Postconditions | User is viewing details of a task |
+| Trigger | User selects a task from the task list |
 ##### Basic Flow
 1. User selects a task from the task list
 2. User is then brought to the page for the selected task
@@ -230,18 +188,12 @@ N/A
 ##### Use Case Description
 As a task requester, I want to edit the details for any one of my tasks.
 
-##### Primary Actor
-Task Requester
-
-##### Preconditions
-A user must be logged in and viewing the task
-
-##### Postconditions
-Edits are applied
-
-##### Trigger
-User selects selects edit on a task 
-
+| | |
+| - |:- |
+| Primary Actor | Task Requester |
+| Preconditions | A user must be logged in and viewing the task |
+| Postconditions | Edits are applied |
+| Trigger | User selects selects edit on a task  |
 ##### Basic Flow
 1. User selects edit option on a task
 2. User is brought to an edit screen
@@ -262,18 +214,12 @@ User selects selects edit on a task
 Use Case Description
 As a user, I would like to create an account to use GeoTask. I would like to provide a unique username, and my contact information. I would like to have my account protected by an authenticating factor. 
 
-##### Primary Actor
-End User
-
-##### Preconditions
-User does not have an account and is on login screen
-
-##### Postconditions
-User is directed to the main page
-
-##### Trigger
-User selects create account
-
+| | |
+| - |:- |
+| Primary Actor | End User |
+| Preconditions | User does not have an account and is on login screen |
+| Postconditions | User is directed to the main page |
+| Trigger | User selects create account |
 ##### Basic Flow
 1. User selects Create a new account option in the start screen
 2. User then enters a unique username, and provides contact information and the user provides a password
@@ -294,18 +240,12 @@ User selects create account
 ##### Use Case Description
 As a user, I want to view and edit details on my profile
 
-##### Primary Actor
-User
-
-##### Preconditions
-A user must be logged in and is viewing the menu
-
-##### Postconditions
-Changes made to profile should be saved to the server
-
-##### Trigger
-User selects ‘Profile’ from the menu
-
+| | |
+| - |:- |
+| Primary Actor | User |
+| Preconditions | A user must be logged in and is viewing the menu |
+| Postconditions | Changes made to profile should be saved to the server |
+| Trigger | User selects ‘Profile’ from the menu |
 ##### Basic Flow
 1. User selects profile from the menu and is taken to a page where they can view profile details
 2. The user selects then selects edit and is taken to a page where they can edit details of their profile
@@ -323,18 +263,12 @@ User selects ‘Profile’ from the menu
 ##### Use Case Description
 A User wants to view another person’s profile.
 
-##### Primary Actor
-User
-
-##### Preconditions
-The User is viewing a task of _any_ kind.
-
-##### Postconditions
-The user is viewing the profile they select.
-
-##### Trigger
-The user clicks on the name of another user.
-
+| | |
+| - |:- |
+| Primary Actor | User |
+| Preconditions | The User is viewing a task of _any_ kind. |
+| Postconditions | The user is viewing the profile they select. |
+| Trigger | The user clicks on the name of another user. |
 ##### Basic Flow
 1. The user is viewing a task 
 2. selects the requester name _or_ selects a bidder’s name from a list of bids
@@ -349,18 +283,12 @@ N/A
 ##### Use Case Description
 A User wants to add filters to the list of tasks to view tasks more specifically
 
-##### Primary Actor
-User
-
-##### Preconditions
-The User is viewing the list of tasks.
-
-##### Postconditions
-The user is viewing the list of tasks where the tasks contain all the keywords and have matching status to the one provided by the user.
-
-##### Trigger
-The user selects the “filters” option.
-
+| | |
+| - |:- |
+| Primary Actor | User |
+| Preconditions | The User is viewing the list of tasks. |
+| Postconditions | The user is viewing the list of tasks where the tasks contain all the keywords and have matching status to the one provided by the user. |
+| Trigger | The user selects the “filters” option. |
 ##### Basic Flow
 1. The user is viewing the task list
 2. The user selects the filters option
@@ -379,14 +307,13 @@ The user selects the “filters” option.
 ## (4.b) (SearchByDistance)
 ##### Use Case Description
 A User wants to filter the list of tasks by distance from them.
-##### Primary Actor
-User
-##### Preconditions
-The User is viewing the list of tasks.
-##### Postconditions
-The user is viewing the list of tasks where the tasks have less or equal distance to the range entered.
-##### Trigger
-The user selects the “filters” option.
+
+| | |
+| - |:- |
+| Primary Actor | User |
+| Preconditions | The User is viewing the list of tasks. |
+| Postconditions | The user is viewing the list of tasks where the tasks have less or equal distance to the range entered. |
+| Trigger | The user selects the “filters” option. |
 ##### Basic Flow
 1. The user is viewing the task list
 2. The user selects the filters option
@@ -404,14 +331,13 @@ The user selects the “filters” option.
 ###### {see US 05.01.01}
 ##### Use Case Description
 As a task provider, I want to make a bid on a given task with status: requested or bidded using a monetary amount
-##### Primary Actor
-Task Provider
-##### Preconditions
-The user is currently viewing the details of a bid
-##### Postconditions
-A notification is sent to the requester, the task appears in the providers list
-##### Trigger
-The user chooses to add bid
+
+| | |
+| - |:- |
+| Primary Actor | Task Provider |
+| Preconditions | The user is currently viewing the details of a bid |
+| Postconditions | A notification is sent to the requester, the task appears in the providers list |
+| Trigger | The user chooses to add bid |
 ##### Basic Flow
 1. The user chooses to add bid
 2. The user is given a prompt to enter information (amount, optional description...)
@@ -432,14 +358,13 @@ The user chooses to add bid
 ###### {see US 05.02.01}
 ##### Use Case Description
 A Provider wants to view tasks that they have bidded on.
-##### Primary Actor
-Provider
-##### Preconditions
-The provider is viewing the list of tasks.
-##### Postconditions
-The provider is viewing the list of tasks which they have previously bidded on.
-##### Trigger
-The user selects the “provider view” option.
+
+| | |
+| - |:- |
+| Primary Actor | Provider |
+| Preconditions | The provider is viewing the list of tasks. |
+| Postconditions | The provider is viewing the list of tasks which they have previously bidded on. |
+| Trigger | The user selects the “provider view” option. |
 ##### Basic Flow
 1. The provider is viewing the task list and selects the provider view option
 2. The list now displays only the tasks which have been bidded on by the provider
@@ -452,14 +377,13 @@ N/A
 ###### {see US 01.02.01, US 05.04.01}
 ##### Use Case Description
 A Requester wants to view tasks that they have bidded on.
-##### Primary Actor
-Requester
-##### Preconditions
-The requester is viewing the list of tasks.
-##### Postconditions
-The requester is viewing the list of tasks which they have requested and have been bidded on.
-##### Trigger
-The user selects the “requester view” option and applies the filter for status = bidded.
+
+| | |
+| - |:- |
+| Primary Actor | Requester |
+| Preconditions | The requester is viewing the list of tasks. |
+| Postconditions | The requester is viewing the list of tasks which they have requested and have been bidded on. |
+| Trigger | The user selects the “requester view” option and applies the filter for status = bidded. |
 ##### Basic Flow
 1. The requester is viewing the task list and selects the requester view option
 2. The list now displays only the tasks which have been requested by the requester
@@ -477,15 +401,13 @@ The user selects the “requester view” option and applies the filter for stat
 ###### {see US 05.05.01}
 ##### Use Case Description
 As a task requester, I want to view the bids on one of my tasks
-##### Primary Actor
-Task Requester
-##### Preconditions
-User has tasks and has navigated to the lists of tasks and selected to view the details on one of the tasks.
-##### Postconditions
-The requester is presented with a list of bids on the task that was selected.
 
-##### Trigger
-The user has clicked on the “Bid List” option
+| | |
+| - |:- |
+| Primary Actor | Task Requester |
+| Preconditions | User has tasks and has navigated to the lists of tasks and selected to view the details on one of the tasks. |
+| Postconditions | The requester is presented with a list of bids on the task that was selected. |
+| Trigger | The user has clicked on the “Bid List” option |
 ##### Basic Flow
 1. The user clicks on bid list
 2. The list of bidders is shown
@@ -500,15 +422,13 @@ The user has clicked on the “Bid List” option
 ###### {see US 02.02.01, US 05.06.01}
 ##### Use Case Description
 As a task requester, I want to accept a bid on one of my tasks
-##### Primary Actor
-Task Requester
-##### Preconditions
-The user is currently viewing the list of bidders
-##### Postconditions
-The task is no longer visible in searches
-The task appears in the task providers task list
-##### Trigger
-The user has clicked on a bid
+
+| | |
+| - |:- |
+| Primary Actor | Task Requester |
+| Preconditions | The user is currently viewing the list of bidders |
+| Postconditions | The task is no longer visible in searches, The task appears in the task providers task list |
+| Trigger | The user has clicked on a bid |
 ##### Basic Flow
 1. The user clicks on bid
 2. A prompt appears to the user
@@ -524,16 +444,16 @@ The user has clicked on a bid
 
 ## (5.f) (DeclineBid)
 ###### {see US 02.02.01, US 05.07.01}
+
 ##### Use Case Description
  As a task requester, I want to decline a bid on one of my tasks
-##### Primary Actor
-Task Requester
-##### Preconditions
-The user is currently viewing the list of bidders
-##### Postconditions
-The bid no longer appears in the bid list
-##### Trigger
-The user has clicked on a bid
+
+| | |
+| - |:- |
+| Primary Actor | Task Requester |
+| Preconditions | The user is currently viewing the list of bidders |
+| Postconditions | The bid no longer appears in the bid list |
+| Trigger | The user has clicked on a bid |
 ##### Basic Flow
 1. The user clicks on bid
 2. A prompt appears to the user
@@ -545,17 +465,17 @@ n/a
 # (6) - Task Assignment Interactions
 ## (6.a) (ViewMyAcceptedTasksAsProvider)
 ###### {see US 06.01.01}
+
 ##### Use Case Description
 As a task provider, I want to view a list of tasks I am assigned to
-##### Primary Actor
-Task Provider
-##### Preconditions
-User user is logged in. 
-User has a filter selected for showing only active tasks and is viewing the list
-##### Postconditions
-User is viewing active tasks
-##### Trigger
-User selects Task Performer from  list of options after having a filter that only shows active tasks applied
+
+| | |
+| - |:- |
+| Primary Actor | Task Provider |
+| Preconditions | User has a filter selected for showing only active tasks and is viewing the list |
+| Postconditions | User is viewing active tasks |
+| Trigger | User selects Task Performer from  list of options after having a filter that only shows active tasks applied |
+
 ##### Basic Flow
 1. User selects from the list of options
 2. User then selects on the filter option
@@ -572,15 +492,13 @@ Skip step 3.
 ###### {see US 06.02.01}
 ##### Use Case Description
 As a Task Requester, I want to view a list of my tasks with status assigned
-##### Primary Actor
-Task Requester
-##### Preconditions
-User is on main screen
-User is logged in
-##### Postconditions
-What postconditions must be met after this use case has ended
-##### Trigger
-What event triggers this use case
+
+| | |
+| - |:- |
+| Primary Actor | Task Requester |
+| Preconditions | User is on main menu screen |
+| Postconditions | User is viewing list |
+| Trigger | User selects to change view |
 ##### Basic Flow
 1. User selects from the list of options
 2. User then selects on the requester view option
@@ -592,17 +510,16 @@ What event triggers this use case
 # (7) - Task Completion Interactions
 ## (7.a) (ChangeStatusComplete)
 ###### {see US 07.01.01, US 01.03.01}
+
 ##### Use Case Description
 As a Task requester, i want to change one of my accepted tasks status to complete
-##### Primary Actor
-Task requester
-##### Preconditions
-User is logged in
-User is on the main menu
-##### Postconditions
-Task requesters task will be changed status to completed 
-##### Trigger
-Task requester selects edit option and changes status to completed
+
+| | |
+| - |:- |
+| Primary Actor | Task requester |
+| Preconditions | User is logged in, user is on the main menu |
+| Postconditions | Task requesters task will be changed status to completed  |
+| Trigger | Task requester selects edit option and changes status to completed |
 ##### Basic Flow
 1. User selects on the list of options
 2. User then selects on the task requester option
@@ -618,15 +535,13 @@ N/A
 ###### {see US 07.02.01, US 01.03.01}
 ##### Use Case Description
 As a task requester, i want to change one of my accepted tasks back to bidding
-##### Primary Actor
-Task requester
-##### Preconditions
-User is logged in
-User is on the main menu
-##### Postconditions
-Task requesters task will be changed status to bidding
-##### Trigger
-Task requester selects edit option and changes status to bidding
+
+| | |
+| - |:- |
+| Primary Actor | Task requester |
+| Preconditions | User is logged in, user is on the main menu |
+| Postconditions | Task requesters task will be changed status to bidding |
+| Trigger | Task requester selects edit option and changes status to bidding |
 ##### Basic Flow
 1. User selects on the list of options
 2. User then selects on the task requester option
