@@ -22,7 +22,7 @@ As a GeoTask User I want to access my information by providing an authenticating
 6. Return to step 3
 
 ##### Scheduled Release Date
-Week 9 (Apr. 16 - Apr. 22)
+[Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
 ## (1.b) (RequestNew)
