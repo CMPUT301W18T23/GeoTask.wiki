@@ -1,4 +1,5 @@
-# (1.a) (Login)
+# (1) - Universal Basic User Interactions
+## (1.a) (Login)
 ##### Use Case Description
 As a GeoTask User I want to access my information by providing an authenticating factor. 
 
@@ -21,7 +22,7 @@ N/A
 
 ***
 
-# (1.b) (RequestNew)
+## (1.b) (RequestNew)
 ##### Use Case Description
 A requester wants to request a task, giving it a description, and optionally a location and photographs. It’s status is initially “requested”
 
@@ -45,7 +46,7 @@ User selects “Request New” option and cancels their entry.
 
 ***
 
-# (1.c) (ViewMyTasksAsRequester)
+## (1.c) (ViewMyTasksAsRequester)
 ##### Use Case Description
 As a requester, I want to view a list of my Tasks, to see the Title, Status, Bid, Description, and Photographs 
 
@@ -69,7 +70,7 @@ User selects on the list of options. User then selects on the filter option. Use
 
 ***
 
-# (1.d) (DelTask)
+## (1.d) (DelTask)
 ##### Use Case Description
 As a requester, I would like to delete a task that I have requested.
 
@@ -93,7 +94,7 @@ The requester decides not to delete, so they select no when prompted, and the ta
 
 ***
 
-# (1.e) (Logout )
+## (1.e) (Logout )
 ##### Use Case Description
 As a User, I would like to logout.
 
@@ -118,7 +119,7 @@ N/A
 
 ***
 
-# (1.f) (ViewAllTasks)
+## (1.f) (ViewAllTasks)
 ##### Use Case Description
 A User wishes to view all of the tasks (requested, bidded, accepted by him/her, or completed for him/her).
 
@@ -142,7 +143,7 @@ N/A
 
 ***
 
-# (1.g) ViewAllMapTasks
+## (1.g) ViewAllMapTasks
 ##### Use Case Description
 As a user, I want to view all tasks based on geolocation. 
 
@@ -166,8 +167,8 @@ User selects on the list of options. User then selects on the mapview option. Th
 the user may use a filter which will change the search results. 
 
 ***
-
-# (2.a) (ViewTaskDetail)
+# (2) - Task Interactions
+## (2.a) (ViewTaskDetail)
 ##### Use Case Description
 As a user, I want to view details of a task: title, description, status, lowest bid, location, photographs, requester, ...
 
@@ -190,8 +191,8 @@ User wishes to view a task. User selects a task from the task list, and is then 
 N/A
 
 ***
-
-# (3.a) (Profile Registration)
+# (3) - User Profile Interactions
+## (3.a) (Profile Registration)
 Use Case Description
 As a user, I would like to create an account to use GeoTask. I would like to provide a unique username, and my contact information. I would like to have my account protected by an authenticating factor. 
 
@@ -216,7 +217,7 @@ User decides to hit cancel button
 
 ***
 
-# (3.b) (EditProfile)
+## (3.b) (EditProfile)
 ##### Use Case Description
 As a user, I want to view and edit details on my profile
 
@@ -240,7 +241,7 @@ User wishes to edit their profile. User selects profile from the menu and is tak
 
 ***
 
-# (3.c) (ViewAnotherProfile)
+## (3.c) (ViewAnotherProfile)
 ##### Use Case Description
 A User wants to view another person’s profile.
 
@@ -263,8 +264,8 @@ The user is viewing a task and either selects the requester name or selects a bi
 N/A
 
 ***
-
-# (4.a) (Search)
+# (4) - Searching Interactions
+## (4.a) (Search)
 ##### Use Case Description
 A User wants to add filters to the list of tasks to view tasks more specifically
 
@@ -288,7 +289,7 @@ The user is in the process of applying a filter and decides to cancel, the user 
 
 ***
 
-# (4.b) (SearchByDistance)
+## (4.b) (SearchByDistance)
 ##### Use Case Description
 A User wants to filter the list of tasks by distance from them.
 ##### Primary Actor
@@ -305,8 +306,8 @@ The user is viewing the task list, selects the filters option, enters the range 
 The user is in the process of applying a filter and decides to cancel, the user hits back and the list remains as it was before the filter.
 
 ***
-
-# (5.a) (Bid)
+# (5) - Task Bidding Interactions
+## (5.a) (Bid)
 ##### Use Case Description
 As a task provider, I want to make a bid on a given task with status: requested or bidded using a monetary amount
 ##### Primary Actor
@@ -333,7 +334,7 @@ Return to main screen
 
 ***
 
-# (5.b) (ViewMyBiddedTasks)
+## (5.b) (ViewMyBiddedTasks)
 ##### Use Case Description
 A Provider wants to view tasks that they have bidded on.
 ##### Primary Actor
@@ -351,7 +352,7 @@ N/A
 
 ***
 
-# (5.c) (ViewMyTasksWhichHaveBids)
+## (5.c) (ViewMyTasksWhichHaveBids)
 ##### Use Case Description
 A Requester wants to view tasks that they have bidded on.
 ##### Primary Actor
@@ -369,7 +370,7 @@ The requester decides to cancel the search after going into requester view. They
 
 ***
 
-# (5.d) (ViewBidsOnTask)
+## (5.d) (ViewBidsOnTask)
 ##### Use Case Description
 As a task requester, I want to view the bids on one of my tasks
 ##### Primary Actor
@@ -390,7 +391,7 @@ The list of bidders is shown
  
 ***
 
-# (5.e) (AcceptBid)
+## (5.e) (AcceptBid)
 ##### Use Case Description
 As a task requester, I want to accept a bid on one of my tasks
 ##### Primary Actor
@@ -415,7 +416,7 @@ The task is now assigned to the task provider and the state of the task has chan
 
 ***
 
-# (5.f) (DeclineBid)
+## (5.f) (DeclineBid)
 ##### Use Case Description
  As a task requester, I want to decline a bid on one of my tasks
 ##### Primary Actor
@@ -434,8 +435,8 @@ The bid no longer appears in the list of bids
 n/a
 
 ***
-
-# (6.a) (ViewMyAcceptedTasksAsProvider)
+# (6) - Task Assignment Interactions
+## (6.a) (ViewMyAcceptedTasksAsProvider)
 ##### Use Case Description
 As a task provider, I want to view a list of tasks I am assigned to
 ##### Primary Actor
@@ -454,7 +455,7 @@ Task performer may forget to filter tasks and would list all tasks, bids and pre
 
 ***
 
-# (6.b) (ViewMyAssignedTasksAsRequesters)
+## (6.b) (ViewMyAssignedTasksAsRequesters)
 ##### Use Case Description
 As a Task Requester, I want to view a list of my tasks with status assigned
 ##### Primary Actor
@@ -472,8 +473,8 @@ User selects from the list of options. User then selects on the request view opt
 The task requester may filter the options which will alter the search results
 
 ***
-
-# (7.a) (ChangeStatusComplete)
+# (7) - Task Completion Interactions
+## (7.a) (ChangeStatusComplete)
 ##### Use Case Description
 As a Task requester, i want to change one of my accepted tasks status to complete
 ##### Primary Actor
@@ -492,7 +493,7 @@ N/A
 
 ***
 
-# (7.b) (ChangeStatusNotComplete)
+## (7.b) (ChangeStatusNotComplete)
 ##### Use Case Description
 As a task requester, i want to change one of my accepted tasks back to bidding
 ##### Primary Actor
