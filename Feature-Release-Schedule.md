@@ -70,12 +70,12 @@
 |4.a      |Search                        |               |               |               |               |
 |4.b      |SearchByDistance              |               |               |mtang3/lepoidev|Release        |
 |Bidding  |                              |               |               |               |               |
-|5.a      |Bid                           |               |               |               |               |
+|5.a      |Bid                           |kehan1/jejewitt|               |               |               |
 |5.b      |ViewMyBiddedTasks             |               |               |               |               |
 |5.c      |ViewMyTasksWhichHaveBids      |               |               |               |               |
 |5.d      |ViewBidsOnTask                |               |               |               |               |
-|5.e      |AcceptBid                     |               |               |               |               |
-|5.f      |DeclineBid                    |               |               |               |Release        |
+|5.e      |AcceptBid                     |               |               |kehan1/jejewitt|               |
+|5.f      |DeclineBid                    |kehan1/jejewitt|               |               |Release        |
 |Assign   |                              |               |               |               |Release        |
 |6.a      |ViewMyAcceptedTasksAsProvider |               |kalyan/tdloeppk|               |               |
 |6.b      |ViewMyAssignedTasksAsRequester|               |               |kalyan/tdloeppk|               |
