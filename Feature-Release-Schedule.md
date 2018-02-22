@@ -19,7 +19,7 @@
 |1.f      |ViewAllAvailableTasks         |kalyan/tdloeppk|Release        |               |               |               |
 |1.g      |ViewAllMapTasks               |               |               |               |               |               |
 |Task     |                              |               |               |               |               |               |
-|2.a      |ViewTaskDetail                |               |               |               |               |Release        |
+|2.a      |ViewTaskDetail                |               |               |kalyan/tdloeppk|               |Release        |
 |Users    |                              |               |               |               |               |               |
 |3.a      |Register                      |kehan1/jejewitt|Release        |               |               |               |
 |3.b      |EditProfile                   |               |kehan1/jejewitt|               |               |               |
