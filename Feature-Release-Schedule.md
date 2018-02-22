@@ -77,8 +77,8 @@
 |5.e      |AcceptBid                     |               |               |               |               |
 |5.f      |DeclineBid                    |               |               |               |Release        |
 |Assign   |                              |               |               |               |Release        |
-|6.a      |ViewMyAcceptedTasksAsProvider |               |               |               |               |
-|6.b      |ViewMyAssignedTasksAsRequester|               |               |               |               |
+|6.a      |ViewMyAcceptedTasksAsProvider |               |kalyan/tdloeppk|               |               |
+|6.b      |ViewMyAssignedTasksAsRequester|               |               |kalyan/tdloeppk|               |
 |TaskDone |                              |               |               |               |               |
 |7.a      |ChangeStatusComplete          |               |               |               |Release        |
 |7.b      |ChangeStatusNotComplete       |               |               |               |Release        |
