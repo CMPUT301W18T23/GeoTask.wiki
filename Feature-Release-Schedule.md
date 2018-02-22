@@ -46,41 +46,41 @@
 |--------:|------------------------------|---------------|---------------|---------------|---------------|
 |         |Feature Name                  |Mar.26 - Apr.01|Apr.02 - Apr.08|Apr.09 - Apr.15|Apr.16 - Apr.22|
 |Backend  |                              |               |               |               |Release        |
-|         |Notify                        |               |               |               |               |
-|         |ElasticSearchPush             |               |               |               |               |
-|         |ElasticSearchPull             |               |               |               |               |
-|         |Sync                          |               |               |               |Release        |
-|         |Chat                          |               |               |               |Release        |
+|         |Notifications Sent to Users   |               |               |               |               |
+|         |ES(Put Data in Server         |               |               |               |               |
+|         |ES(Retrieve Data from Server  |               |               |               |               |
+|         |Sync Offline Data to Server   |               |               |               |Release        |
+|         |Chat With Other Users         |               |               |               |Release        |
 |Basic    |                              |               |               |               |               |
 |1.a      |Login                         |               |               |               |Release        |
-|1.b      |RequestNew                    |               |               |               |               |
-|1.b.i    |AddPhoto                      |               |               |               |Release        |
-|1.b.ii   |AddLocation                   |               |               |               |Release        |
-|1.c      |ViewMyTaskAsRequester         |               |               |               |               |
-|1.d      |DelTask                       |               |               |               |Release        |
+|1.b      |Request New Task              |               |               |               |               |
+|1.b.i    |Add Photo To Task             |               |               |               |Release        |
+|1.b.ii   |Add Location To Task          |               |               |               |Release        |
+|1.c      |View My Task As Requester     |               |               |               |               |
+|1.d      |Delete Task                   |               |               |               |Release        |
 |1.e      |Logout                        |               |               |kehan1/jejewitt|Release        |
-|1.f      |ViewAllAvailableTasks         |               |               |               |               |
-|1.g      |ViewAllMapTasks               |               |kehan1/jejewitt|               |Release        |
+|1.f      |View All Available Tasks      |               |               |               |               |
+|1.g      |View All Tasks on Map         |               |kehan1/jejewitt|               |Release        |
 |Task     |                              |               |               |               |               |
-|2.a      |ViewTaskDetail                |               |               |               |               |
+|2.a      |View Task Detail              |               |               |               |               |
 |2.b      |Edit Task Detail              |               |               |               |               |
 |Users    |                              |               |               |               |               |
 |3.a      |Register                      |               |               |               |               |
-|3.b      |EditProfile                   |               |               |               |Release        |
-|3.c      |ViewAnotherProfile            |               |               |               |               |
+|3.b      |Edit Profile                  |               |               |               |Release        |
+|3.c      |View Another Profile          |               |               |               |               |
 |Search   |                              |               |               |               |               |
 |4.a      |Search                        |               |               |               |               |
-|4.b      |SearchByDistance              |               |               |mtang3/lepoidev|Release        |
+|4.b      |Search By Distance            |               |               |mtang3/lepoidev|Release        |
 |Bidding  |                              |               |               |               |               |
-|5.a      |Bid                           |kehan1/jejewitt|               |               |               |
-|5.b      |ViewMyBiddedTasks             |               |               |               |               |
-|5.c      |ViewMyTasksWhichHaveBids      |               |               |               |               |
-|5.d      |ViewBidsOnTask                |               |               |               |               |
-|5.e      |AcceptBid                     |               |               |kehan1/jejewitt|               |
-|5.f      |DeclineBid                    |kehan1/jejewitt|               |               |Release        |
+|5.a      |Place Bid                     |kehan1/jejewitt|               |               |               |
+|5.b      |View My Bidded Tasks          |               |               |               |               |
+|5.c      |View My Tasks Which Have Bids |               |               |               |               |
+|5.d      |View Bids On Task             |               |               |               |               |
+|5.e      |Accept Bid                    |               |               |kehan1/jejewitt|               |
+|5.f      |Decline Bid                   |kehan1/jejewitt|               |               |Release        |
 |Assign   |                              |               |               |               |Release        |
-|6.a      |ViewMyAcceptedTasksAsProvider |               |kalyan/tdloeppk|               |               |
-|6.b      |ViewMyAssignedTasksAsRequester|               |               |kalyan/tdloeppk|               |
+|6.a      |View My Accepted Tasks ...    |               |kalyan/tdloeppk|               |               |
+|6.b      |View My Assigned Tasks ...    |               |               |kalyan/tdloeppk|               |
 |TaskDone |                              |               |               |               |               |
-|7.a      |ChangeStatusComplete          |kalyan/tdloeppk|               |               |Release        |
-|7.b      |ChangeStatusNotComplete       |kalyan/tdloeppk|               |               |Release        |
+|7.a      |Change Status When Complete   |kalyan/tdloeppk|               |               |Release        |
+|7.b      |Change Status When Not ...    |kalyan/tdloeppk|               |               |Release        |
