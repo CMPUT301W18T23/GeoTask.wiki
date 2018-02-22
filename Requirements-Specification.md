@@ -236,7 +236,24 @@
 
 ***
 
-## (5.b) (View My Bidded Tasks)
+## (5.b) (Delete Bid)
+###### {Related User Stories: US 05.01.01}
+| | |
+| - |:- |
+| Use Case Description | As a task provider, I want to delete a bid of mine on a given task with status: requested or bidded|
+| Primary Actor | Task Provider |
+| Preconditions | Task screen is displayed |
+| Postconditions | Task screen is displayed, the task no longer appears in the providers list, the bid no longer appears in the bids list |
+| Trigger | The user chooses to delete bid |
+| Basic Flow | 1. The user chooses to delete bid <br> 2. Task screen is displayed, bid no longer appears in the bids list <br> |
+| Alternate Flows | N/A |
+
+##### Scheduled Release Date
+[Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
+
+***
+
+## (5.c) (View My Bidded Tasks)
 ###### {Related User Stories: US 05.02.01}
 | | |
 | - |:- |
@@ -253,7 +270,7 @@
 
 ***
 
-## (5.c) (View My Tasks Which Have Bids)
+## (5.d) (View My Tasks Which Have Bids)
 ###### {Related User Stories: US 01.02.01, US 05.04.01}
 | | |
 | - |:- |
@@ -270,7 +287,7 @@
 
 ***
 
-## (5.d) (View Bids On Task)
+## (5.e) (View Bids On Task)
 ###### {Related User Stories: US 05.05.01}
 | | |
 | - |:- |
@@ -287,7 +304,7 @@
  
 ***
 
-## (5.e) (Accept Bid)
+## (5.f) (Accept Bid)
 ###### {Related User Stories: US 02.02.01, US 05.06.01}
 | | |
 | - |:- |
@@ -303,7 +320,7 @@
 [Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
 ***
 
-## (5.f) (Decline Bid)
+## (5.g) (Decline Bid)
 ###### {Related User Stories: US 02.02.01, US 05.07.01}
 
 | | |
