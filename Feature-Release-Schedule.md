@@ -2,7 +2,7 @@
 |Release 1|                              | Week 1        | Week 2        | Week 3        | Week 4        | Week 5        |
 |--------:|------------------------------|---------------|---------------|---------------|---------------|---------------|
 |         |                              |Feb.19 - Feb.25|Feb.26 - Mar.04|Mar.05 - Mar.11|Mar.12 - Mar.18|Mar.19 - Mar.25|
-|Backend  |                              |               |               |               |               |               |
+|Backend  |Feature Name                  |               |               |               |               |               |
 |         |Notify                        |               |               |               |               |               |
 |         |ElasticSearchPush             |mtang3/lepoidev|Release        |               |               |               |
 |         |ElasticSearchPull             |               |mtang3/lepoidev|Release        |               |               |
@@ -43,7 +43,7 @@
 
 |Release 2|                              | Week 6        | Week 7        | Week 8        | Week 9        |
 |--------:|------------------------------|---------------|---------------|---------------|---------------|
-|         |                              |Mar.26 - Apr.01|Apr.02 - Apr.08|Apr.09 - Apr.15|Apr.16 - Apr.22|
+|         |Feature Name                  |Mar.26 - Apr.01|Apr.02 - Apr.08|Apr.09 - Apr.15|Apr.16 - Apr.22|
 |Backend  |                              |               |               |               |Release        |
 |         |Notify                        |               |               |               |               |
 |         |ElasticSearchPush             |               |               |               |               |
