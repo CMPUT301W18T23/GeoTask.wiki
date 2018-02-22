@@ -73,7 +73,7 @@
 |4.b      |Search By Distance            |               |               |mtang3/lepoidev|Release        |
 |Bidding  |                              |               |               |               |               |
 |5.a      |Place Bid                     |kehan1/jejewitt|               |               |               |
-|5.b      |View My Bidded Tasks          |               |               |               |               |
+|5.b      |View My Bidded Tasks          |               |kehan1/jejewitt|               |               |
 |5.c      |View My Tasks Which Have Bids |               |               |               |               |
 |5.d      |View Bids On Task             |               |               |               |               |
 |5.e      |Accept Bid                    |               |               |kehan1/jejewitt|               |
