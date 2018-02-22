@@ -28,15 +28,15 @@
 |4.a      |Search                        |               |mtang3/lepoidev|               |               |Release        |
 |4.b      |SearchByDistance              |               |               |               |               |               |
 |Bidding  |                              |               |               |               |               |               |
-|5.a      |Bid                           |               |               |               |               |Release        |
+|5.a      |Bid                           |               |kehan1/jejewitt|               |               |Release        |
 |5.b      |ViewMyBiddedTasks             |               |               |               |               |Release        |
-|5.c      |ViewMyTasksWhichHaveBids      |               |               |               |               |Release        |
-|5.d      |ViewBidsOnTask                |               |               |               |               |Release        |
+|5.c      |ViewMyTasksWhichHaveBids      |               |               |kehan1/jejewitt|               |Release        |
+|5.d      |ViewBidsOnTask                |               |               |kehan1/jejewitt|               |Release        |
 |5.e      |AcceptBid                     |               |               |               |               |               |
 |5.f      |DeclineBid                    |               |               |               |               |               |
 |Assign   |                              |               |               |               |               |               |
-|6.a      |ViewMyAcceptedTasksAsProvider |               |               |               |               |Release        |
-|6.b      |ViewMyAssignedTasksAsRequester|               |               |               |               |Release        |
+|6.a      |ViewMyAcceptedTasksAsProvider |               |               |               |kehan1/jejewitt|Release        |
+|6.b      |ViewMyAssignedTasksAsRequester|               |               |               |kehan1/jejewitt|Release        |
 |TaskDone |                              |               |               |               |               |               |
 |7.a      |ChangeStatusComplete          |               |               |               |               |               |
 |7.b      |ChangeStatusNotComplete       |               |               |               |               |               |
