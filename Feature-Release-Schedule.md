@@ -3,18 +3,18 @@
 |--------:|------------------------------|---------------|---------------|---------------|---------------|---------------|
 |         |                              |Feb.19 - Feb.25|Feb.26 - Mar.04|Mar.05 - Mar.11|Mar.12 - Mar.18|Mar.19 - Mar.25|
 |Backend  |Feature Name                  |               |               |               |               |               |
-|         |Notify                        |               |               |               |               |               |
+|         |Notify                        |               |               |               |               |mtang3/lepoidev|
 |         |ElasticSearchPush             |mtang3/lepoidev|Release        |               |               |               |
 |         |ElasticSearchPull             |               |mtang3/lepoidev|Release        |               |               |
-|         |Sync                          |               |               |               |               |               |
-|         |Chat                          |               |               |               |               |               |
+|         |Sync                          |               |               |mtang3/lepoidev|               |               |
+|         |Chat                          |               |               |               |mtang3/lepoidev|               |
 |Basic    |                              |               |               |               |               |               |
-|1.a      |Login                         |               |               |               |               |               |
+|1.a      |Login                         |               |               |kalyan/tdloeppk|               |               |
 |1.b      |RequestNew                    |               |kalyan/tdloeppk|Release        |               |               |
-|1.b.i    |AddPhoto                      |               |               |               |               |               |
-|1.b.ii   |AddLocation                   |               |               |               |               |               |
-|1.c      |ViewMyTaskAsRequester         |               |               |               |               |Release        |
-|1.d      |DelTask                       |               |               |               |               |               |
+|1.b.i    |AddPhoto                      |               |               |mtang3/lepoidev|               |               |
+|1.b.ii   |AddLocation                   |               |               |mtang3/lepoidev|               |               |
+|1.c      |ViewMyTaskAsRequester         |               |               |               |kalyan/tdloeppk|Release        |
+|1.d      |DelTask                       |               |               |               |               |kalyan/tdloeppk|
 |1.e      |Logout                        |               |               |               |               |               |
 |1.f      |ViewAllAvailableTasks         |kalyan/tdloeppk|Release        |               |               |               |
 |1.g      |ViewAllMapTasks               |               |               |               |               |               |
