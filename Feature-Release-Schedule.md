@@ -3,6 +3,7 @@
 |--------:|------------------------------|---------------|---------------|---------------|---------------|---------------|
 |         |                              |Feb.19 - Feb.25|Feb.26 - Mar.04|Mar.05 - Mar.11|Mar.12 - Mar.18|Mar.19 - Mar.25|
 |Backend  |Feature Name                  |               |               |               |               |               |
+|         |add merge,testing, etc...     |               |               |               |               |               |
 |         |Notifications Sent to Users   |               |               |               |               |mtang3/lepoidev|
 |         |ES(Put Data in Server)        |mtang3/lepoidev|Release        |               |               |               |
 |         |ES(Retrieve Data from Server) |               |mtang3/lepoidev|Release        |               |               |
