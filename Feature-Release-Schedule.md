@@ -57,7 +57,7 @@
 |1.b.ii   |AddLocation                   |               |               |               |Release        |
 |1.c      |ViewMyTaskAsRequester         |               |               |               |               |
 |1.d      |DelTask                       |               |               |               |Release        |
-|1.e      |Logout                        |               |               |               |Release        |
+|1.e      |Logout                        |               |               |kehan1/jejewitt|Release        |
 |1.f      |ViewAllAvailableTasks         |               |               |               |               |
 |1.g      |ViewAllMapTasks               |               |               |               |Release        |
 |Task     |                              |               |               |               |               |
