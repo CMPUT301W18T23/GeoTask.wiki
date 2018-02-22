@@ -134,8 +134,7 @@
 | Preconditions | A user must be logged in and viewing the Task page of the task they want to edit |
 | Postconditions | Edits are applied and the user is viewing the Task page |
 | Trigger | User selects selects “edit” on a task  |
-| Basic Flow | 1. User selects edit option on a task <br> 2. User is brought to the Edit Task screen <br> 3. user makes modifications <br> 4. Modifications are validated 
-<br> 5. User is returned to the Task page with modified information <br> |
+| Basic Flow | 1. User selects edit option on a task <br> 2. User is brought to the Edit Task screen <br> 3. user makes modifications <br> 4. Modifications are validated <br> 5. User is returned to the Task page with modified information |
 | Alternate Flows | [case invalid input] <br> 4. Modifications are not valid <br> 5. A prompt is shown to the user <br> 6. Return to step 3 <br> |
 
 ##### Scheduled Release Date
