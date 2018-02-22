@@ -59,7 +59,7 @@
 |1.d      |DelTask                       |               |               |               |Release        |
 |1.e      |Logout                        |               |               |kehan1/jejewitt|Release        |
 |1.f      |ViewAllAvailableTasks         |               |               |               |               |
-|1.g      |ViewAllMapTasks               |               |               |               |Release        |
+|1.g      |ViewAllMapTasks               |               |kehan1/jejewitt|               |Release        |
 |Task     |                              |               |               |               |               |
 |2.a      |ViewTaskDetail                |               |               |               |               |
 |Users    |                              |               |               |               |               |
@@ -80,5 +80,5 @@
 |6.a      |ViewMyAcceptedTasksAsProvider |               |kalyan/tdloeppk|               |               |
 |6.b      |ViewMyAssignedTasksAsRequester|               |               |kalyan/tdloeppk|               |
 |TaskDone |                              |               |               |               |               |
-|7.a      |ChangeStatusComplete          |               |               |               |Release        |
-|7.b      |ChangeStatusNotComplete       |               |               |               |Release        |
+|7.a      |ChangeStatusComplete          |kalyan/tdloeppk|               |               |Release        |
+|7.b      |ChangeStatusNotComplete       |kalyan/tdloeppk|               |               |Release        |
