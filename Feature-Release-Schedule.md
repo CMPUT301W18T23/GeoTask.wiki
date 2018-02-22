@@ -22,10 +22,10 @@
 |2.a      |ViewTaskDetail                |               |               |               |               |Release        |
 |Users    |                              |               |               |               |               |               |
 |3.a      |Register                      |kehan1/jejewitt|Release        |               |               |               |
-|3.b      |EditProfile                   |               |               |               |               |               |
-|3.c      |ViewAnotherProfile            |               |               |               |               |Release        |
+|3.b      |EditProfile                   |               |kehan1/jejewitt|               |               |               |
+|3.c      |ViewAnotherProfile            |               |               |kehan1/jejewitt|               |Release        |
 |Search   |                              |               |               |               |               |               |
-|4.a      |Search                        |               |               |               |               |Release        |
+|4.a      |Search                        |               |mtang3/lepoidev|               |               |Release        |
 |4.b      |SearchByDistance              |               |               |               |               |               |
 |Bidding  |                              |               |               |               |               |               |
 |5.a      |Bid                           |               |               |               |               |Release        |
@@ -68,7 +68,7 @@
 |3.c      |ViewAnotherProfile            |               |               |               |               |
 |Search   |                              |               |               |               |               |
 |4.a      |Search                        |               |               |               |               |
-|4.b      |SearchByDistance              |               |               |               |Release        |
+|4.b      |SearchByDistance              |               |               |mtang3/lepoidev|Release        |
 |Bidding  |                              |               |               |               |               |
 |5.a      |Bid                           |               |               |               |               |
 |5.b      |ViewMyBiddedTasks             |               |               |               |               |
