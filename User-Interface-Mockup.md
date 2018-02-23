@@ -1,1 +1,1 @@
-[[https://github.com/CMPUT301W18T23/GeoTask/blob/master/project2/Project2_UI.png]]
+[[https://github.com/CMPUT301W18T23/GeoTask/blob/master/project2/Project2-UI.png]]
