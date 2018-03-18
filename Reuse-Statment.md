@@ -1,18 +1,18 @@
 # EditTaskActivity:
-### used for hinding button:
+##### used for hinding button:
 https://stackoverflow.com/questions/4127725/how-can-i-remove-a-button-or-make-it-invisible-in-android
 
 # ViewTaskAcitivity:
-### Used to detect when profile name is clicked on
+##### Used to detect when profile name is clicked on
 https://stackoverflow.com/questions/6226699/how-to-make-text-view-clickable-in-android
 
 # MenuActivity:
-### on back prevents going to login 
+##### on back prevents going to login 
 https://stackoverflow.com/questions/2354336/android-pressing-back-button-should-exit-the-app
 
-### FOR WISHLIST BUTTON LATER
+##### FOR WISHLIST BUTTON LATER
 https://stackoverflow.com/questions/8244252/star-button-in-android
 
 # Manifest:
-###- gets rid of history on apps that we dont need it on
+##### - gets rid of history on apps that we dont need it on
 http://www.gmarwaha.com/blog/2012/01/18/android-remove-activity-from-history-stack/ 
