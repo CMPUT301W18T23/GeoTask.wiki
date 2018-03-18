@@ -2,7 +2,7 @@
 ##### used for hinding button:
 https://stackoverflow.com/questions/4127725/how-can-i-remove-a-button-or-make-it-invisible-in-android
 
-## ViewTaskAcitivity:
+## TaskViewActivity:
 ##### Used to detect when profile name is clicked on
 https://stackoverflow.com/questions/6226699/how-to-make-text-view-clickable-in-android
 
@@ -16,3 +16,14 @@ https://stackoverflow.com/questions/8244252/star-button-in-android
 ## Manifest:
 ##### - gets rid of history on apps that we dont need it on
 http://www.gmarwaha.com/blog/2012/01/18/android-remove-activity-from-history-stack/ 
+
+## AddTaskActivity:
+## EditProfileActivity:
+## FilterActivity:
+## LoginActivity:
+## MapActivity:
+## RegisterActivity:
+## TestServerAddress:
+## UserEntryStringValidator:
+## ViewBidsActivity:
+## ViewProfileActivity:
