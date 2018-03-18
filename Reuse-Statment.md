@@ -7,3 +7,9 @@ ViewTaskAcitivity:
 Used to detect when profile name is clicked on
 https://stackoverflow.com/questions/6226699/how-to-make-text-view-clickable-in-android
 
+MenuActivity:
+on back prevents going to login 
+https://stackoverflow.com/questions/2354336/android-pressing-back-button-should-exit-the-app
+
+FOR WISHLIST BUTTON LATER
+https://stackoverflow.com/questions/8244252/star-button-in-android
