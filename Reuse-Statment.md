@@ -27,3 +27,7 @@ http://www.gmarwaha.com/blog/2012/01/18/android-remove-activity-from-history-sta
 ## UserEntryStringValidator:
 ## ViewBidsActivity:
 ## ViewProfileActivity:
+##BidArrayAdapter
+https://stackoverflow.com/questions/11281952/listview-with-customized-row-layout-android
+ #####For use of RelativeLayout.
+ #####Author Sajmon, Jul 1, 2012, no licence stated
