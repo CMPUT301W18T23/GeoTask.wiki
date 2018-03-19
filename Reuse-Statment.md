@@ -20,6 +20,8 @@ https://stackoverflow.com/questions/36694263/how-to-change-navigation-header-wid
 http://www.gmarwaha.com/blog/2012/01/18/android-remove-activity-from-history-stack/ 
 
 ## AddTaskActivity:
+https://developer.android.com/training/location/retrieve-current.html#permissions
+https://developer.android.com/training/permissions/requesting.html
 ## EditProfileActivity:
 ## FilterActivity:
 ## LoginActivity:
@@ -56,6 +58,10 @@ https://medium.com/@ajaysaini.official/building-database-with-room-persistence-l
 ## BidListConverter:
 https://stackoverflow.com/questions/44580702/android-room-persistent-library-how-to-insert-class-that-has-a-list-object-fie
 
-## TestStartFromMenuActivity:
+## TestStartFromMenuActivity + TestStartFromViewTask:
 ##### general infromation for testing
 https://developer.android.com/training/testing/espresso/recipes.html
+
+## ElasticSearchController: 
+##### API documentation
+https://github.com/searchbox-io/Jest/tree/master/jest
