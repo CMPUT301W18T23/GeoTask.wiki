@@ -119,7 +119,7 @@
 | Postconditions | User is viewing details of a task on the Task page |
 | Trigger | User selects a task from the task list |
 | Basic Flow | 1. User selects a task from the task list <br> 2. User is then brought to the Task page for the selected task <br> |
-| Alternate Flows | N/A |
+| Alternate Flows | [case view bids] <br> 3. User selects "View Bids" and user is brought to the view bids page |
 
 ##### Scheduled Release Date
 [Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
@@ -133,7 +133,7 @@
 | Primary Actor | Task Requester |
 | Preconditions | A user must be logged in and viewing the Task page of the task they want to edit |
 | Postconditions | Edits are applied and the user is viewing the Task page |
-| Trigger | User selects selects “edit” on a task  |
+| Trigger | User selects selects “edit” on a task they own  |
 | Basic Flow | 1. User selects edit option on a task <br> 2. User is brought to the Edit Task screen <br> 3. user makes modifications <br> 4. Modifications are validated <br> 5. User is returned to the Task page with modified information |
 | Alternate Flows | [case invalid input] <br> 4. Modifications are not valid <br> 5. A prompt is shown to the user <br> 6. Return to step 3 <br> |
 
@@ -145,12 +145,12 @@
 ## (3.a) (Profile Registration)
 | | |
 | - |:- |
-| Use Case Description | As a user, I would like to create an account to use GeoTask. I would like to provide a unique username, and my contact information. I would like to have my account protected by an authenticating factor. |
+| Use Case Description | As a user, I would like to create an account to use GeoTask. I would like to provide a unique email, and my contact information. I would like to have my account protected by an authenticating factor. |
 | Primary Actor | End User |
 | Preconditions | Login screen is displayed |
 | Postconditions | Login screen is displayed |
 | Trigger | User selects register |
-| Basic Flow | 1. User selects Register option in the Login screen <br> 2. User then enters a unique username, and provides contact information <br> 4. The user information is then verified <br> 5. If the user input is valid, the account is created <br> 6. Login screen is displayed <br> |
+| Basic Flow | 1. User selects Register option in the Login screen <br> 2. User then enters a unique email, and provides contact information and username <br> 4. The user information is then verified <br> 5. If the user input is valid, the account is created <br> 6. Login screen is displayed <br> |
 | Alternate Flows | [case invalid input] <br> 5. User input is not valid <br> 6. Return to step 2. <br> [case cancel creation] <br> 6. User decides to hit cancel button, Login screen is displayed <br> |
 
 ##### Scheduled Release Date
@@ -165,7 +165,7 @@
 | Preconditions | A user is logged in, Main screen is displayed |
 | Postconditions | Profile screen is displayed, changes made to profile should be saved to the server |
 | Trigger | User selects ‘Profile’ from the menu |
-| Basic Flow | 1. User selects profile from the menu, Profile screen is displayed <br> 2. The user selects then selects edit, Edit Profile screen is displayed <br> 3. The user then selects save to save data to the server <br> 4. The user is returned to the Profile screen <br> |
+| Basic Flow | 1. User opens the drawer <br> 2. User selects profile from the menu, Edit Profile screen is displayed <br> 3. The user makes edits then selects save to save data to the server <br> 4. The user is returned to the Main screen <br> |
 | Alternate Flows | [case user retracts changes] <br> 3. User selects cancel and the changes are then not saved to the server <br> 4. The user is returned to the Profile screen and the old data persists <br> |
 
 ##### Scheduled Release Date
@@ -195,8 +195,8 @@
 | Preconditions | Main screen is displayed. |
 | Postconditions | Main screen is displayed, the user is viewing the list of tasks where the tasks contain all the keywords and have matching status to the one provided by the user. |
 | Trigger | The user selects the “filters” option. |
-| Basic Flow | 1. The user is viewing the task list <br> 2. The user selects the filters option <br> 3. Filter screen is displayed, the user enters they keywords they wish to filter the list for <br> 4. The user then selects a status to filter for <br> 5. The user applies the filter <br> 6. Main screen is displayed, The user is given a view of the list displayed with the correct filter <br> |
-| Alternate Flows | [case cancel filters] <br> 5. The user decides to cancel <br> 6. Main screen is displayed, the user returns to view the list which has not changed <br> |
+| Basic Flow | 1. The user is viewing the task list <br> 2. The user opens the drawer <br> 3. The user selects the filters option <br> 4. Filter screen is displayed, the user enters they keywords they wish to filter the list for <br> 5. The user then selects a status to filter for <br> 6. The user applies the filter <br> 7. Main screen is displayed, The user is given a view of the list displayed with the correct filter <br> |
+| Alternate Flows | [case cancel filters] <br> 6. The user decides to cancel <br> 7. Main screen is displayed, the user returns to view the list which has not changed <br> |
 
 ##### Scheduled Release Date
 [Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
@@ -211,8 +211,8 @@
 | Preconditions | Main screen is displayed. |
 | Postconditions | Main screen is displayed, the user is viewing the list of tasks where the tasks have less or equal distance to the range entered. |
 | Trigger | The user selects the “filters” option. |
-| Basic Flow | 1. Main screen is displayed, the user is viewing the task list <br> 2. The user selects the filters option <br> 3. Filter screen is displayed, the user enters the range they wish to filter for <br> 4. The user applies the filter <br> 5. Main screen is now displayed with the correct filter to the user <br> |
-| Alternate Flows | [case cancel filter] <br> 4. The user decides to cancel <br> 5. Main screen is displayed, the user returns to view the list which has not changed <br> |
+| Basic Flow | 1. Main screen is displayed, the user is viewing the task list <br> 2. The user opens the drawer <br> 3. The user selects the filters option <br> 4. Filter screen is displayed, the user enters the range they wish to filter for <br> 5. The user applies the filter <br> 6. Main screen is now displayed with the correct filter to the user <br> |
+| Alternate Flows | [case cancel filter] <br> 5. The user decides to cancel <br> 6. Main screen is displayed, the user returns to view the list which has not changed <br> |
 
 ##### Scheduled Release Date
 [Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
