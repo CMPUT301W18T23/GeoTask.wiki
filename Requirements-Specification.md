@@ -242,10 +242,10 @@
 | - |:- |
 | Use Case Description | As a task provider, I want to delete a bid of mine on a given task with status: requested or bidded|
 | Primary Actor | Task Provider |
-| Preconditions | Task screen is displayed |
+| Preconditions | BidList screen is displayed |
 | Postconditions | Task screen is displayed, the task no longer appears in the providers list, the bid no longer appears in the bids list |
 | Trigger | The user chooses to delete bid |
-| Basic Flow | 1. The user chooses to delete bid <br> 2. Task screen is displayed, bid no longer appears in the bids list <br> |
+| Basic Flow | 1. The user clicks on the bid to be deleted <br> 2. The user click on delete in the popup <br> | 3. The bid is deleted and no longer appears in the BidList screen <br>
 | Alternate Flows | N/A |
 
 ##### Scheduled Release Date
@@ -392,9 +392,9 @@
 | Use Case Description | As a task requester, i want to change one of my accepted tasks back to bidding |
 | Primary Actor | Task requester |
 | Preconditions | User is logged in, Main screen is displayed |
-| Postconditions | Task screen is displayed, task will have status bidding |
-| Trigger | Task requester selects edit option and changes status to bidding |
-| Basic Flow | 1. User selects the list of options <br> 2. User then selects the task requester option <br> 3. The user selects the task they wish to update to bidding <br> 4. Task screen is displayed, the user then selects VIEW BIDS<br> 5. View bids screen is displayed, the user then click on the bid that was accepted <br> 6. The user click DELETE in the popup <br> 7. The user press the back button <br> 8. The task will now be shown to be bidding <br> |
+| Postconditions | Task screen is displayed, task will have status Accepted|
+| Trigger | Task requester selects the accepted bid and delete it |
+| Basic Flow | 1. Task screen is displayed, the user then selects VIEW BIDS<br> 2. View bids screen is displayed, the user then click on the bid that was accepted <br> 3. The user click DELETE in the popup <br> 4. The user press the back button <br> 9. The task will now be shown to be bidding <br> |
 | Alternate Flows | N/A |
 
 ##### Scheduled Release Date
