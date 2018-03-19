@@ -26,7 +26,6 @@ https://developer.android.com/training/permissions/requesting.html
 ## LoginActivity:
 ##### Used for setting a ImageView to hold a PNG in the XML
 https://stackoverflow.com/questions/29047902/how-to-add-an-image-to-the-drawable-folder-in-android-studio
-## MapActivity:
 
 ## RegisterActivity:
 ##### passing one object to another activity
