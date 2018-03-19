@@ -1,1 +1,0 @@
-UPDATED RELEASE SCHEDULE: https://docs.google.com/spreadsheets/d/1134Vr5f0xB5TM1mgqcm4lCJehhB0zUotOKBMoH-KMy0/
