@@ -23,6 +23,8 @@ http://www.gmarwaha.com/blog/2012/01/18/android-remove-activity-from-history-sta
 ## EditProfileActivity:
 ## FilterActivity:
 ## LoginActivity:
+##### Used for setting a ImageView to hold a PNG in the XML
+https://stackoverflow.com/questions/29047902/how-to-add-an-image-to-the-drawable-folder-in-android-studio
 ## MapActivity:
 ## RegisterActivity:
 ## TestServerAddress:
