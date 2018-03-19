@@ -228,7 +228,7 @@
 | Preconditions | Task screen is displayed |
 | Postconditions | Task screen is displayed, a notification is sent to the requester, the task appears in the providers list |
 | Trigger | The user chooses to add bid |
-| Basic Flow | 1. The user chooses to add bid <br> 2. The user is given a prompt to enter information (amount, optional description...)  <br> 3. User enters information <br> 4. Information is validated <br> 5. Internal information is updated <br> 6. Task screen is displayed <br> |
+| Basic Flow | 1. The user chooses to add bid <br> 2. The user is given a prompt to enter information (amount, optional description...)  <br> 3. User enters information <br> 4. Information is validated <br> 5. Internal information is updated <br> 6. Task list is displayed <br> |
 | Alternate Flows | [case invalid input] <br> 4. Information is invalid <br> 5. A prompt is shown <br> 6. Return to step 3 <br> |
 
 ##### Scheduled Release Date
