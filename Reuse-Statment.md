@@ -26,7 +26,11 @@ http://www.gmarwaha.com/blog/2012/01/18/android-remove-activity-from-history-sta
 ##### Used for setting a ImageView to hold a PNG in the XML
 https://stackoverflow.com/questions/29047902/how-to-add-an-image-to-the-drawable-folder-in-android-studio
 ## MapActivity:
+
 ## RegisterActivity:
+##### passing one object to another activity
+https://stackoverflow.com/questions/2736389/how-to-pass-an-object-from-one-activity-to-another-on-android
+
 ## TestServerAddress:
 ## UserEntryStringValidator:
 ## ViewBidsActivity:
@@ -41,4 +45,17 @@ https://stackoverflow.com/questions/11281952/listview-with-customized-row-layout
  https://stackoverflow.com/questions/11281952/listview-with-customized-row-layout-android
 #####   For setting a drawable.  <br/>    Author jlopez, Mar 9, 2015, no licence stated
 https://stackoverflow.com/questions/8642823/using-setimagedrawable-dynamically-to-set-image-in-an-imageview
-  
+
+## AsyncCallBackManager:
+##### allows for class to run independently of activity
+http://corochann.com/asynctask-implementation-framework-to-be-independent-from-activity-460.html#C_Register_callback_to_invoke_Activity_method
+
+## UserDAO:
+https://medium.com/@ajaysaini.official/building-database-with-room-persistence-library-ecf7d0b8f3e9
+
+## BidListConverter:
+https://stackoverflow.com/questions/44580702/android-room-persistent-library-how-to-insert-class-that-has-a-list-object-fie
+
+## TestStartFromMenuActivity:
+##### general infromation for testing
+https://developer.android.com/training/testing/espresso/recipes.html
