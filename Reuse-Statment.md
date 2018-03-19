@@ -22,8 +22,7 @@ http://www.gmarwaha.com/blog/2012/01/18/android-remove-activity-from-history-sta
 ## AddTaskActivity:
 https://developer.android.com/training/location/retrieve-current.html#permissions
 https://developer.android.com/training/permissions/requesting.html
-## EditProfileActivity:
-## FilterActivity:
+
 ## LoginActivity:
 ##### Used for setting a ImageView to hold a PNG in the XML
 https://stackoverflow.com/questions/29047902/how-to-add-an-image-to-the-drawable-folder-in-android-studio
@@ -33,10 +32,7 @@ https://stackoverflow.com/questions/29047902/how-to-add-an-image-to-the-drawable
 ##### passing one object to another activity
 https://stackoverflow.com/questions/2736389/how-to-pass-an-object-from-one-activity-to-another-on-android
 
-## TestServerAddress:
-## UserEntryStringValidator:
-## ViewBidsActivity:
-## ViewProfileActivity:
+
 ## BidArrayAdapter:
  ##### For use of RelativeLayout. <br/> Author Sajmon, Jul 1, 2012, no licence stated
 https://stackoverflow.com/questions/11281952/listview-with-customized-row-layout-android
