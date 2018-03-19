@@ -30,4 +30,10 @@ http://www.gmarwaha.com/blog/2012/01/18/android-remove-activity-from-history-sta
 ## BidArrayAdapter:
  ##### For use of RelativeLayout. <br/> Author Sajmon, Jul 1, 2012, no licence stated
 https://stackoverflow.com/questions/11281952/listview-with-customized-row-layout-android
-
+## TaskArrayAdapter:
+##### For general form of custom array adapter.  <br/>    Author Benjamin Molina, Apr 12, 2016, no licence stated
+ https://stackoverflow.com/questions/36579485/how-do-i-use-an-array-of-objects-with-the-android-arrayadapter
+#####  For use of RelativeLayout.  <br/>    Author Sajmon, Jul 1, 2012, no licence stated
+ https://stackoverflow.com/questions/11281952/listview-with-customized-row-layout-android
+#####   For setting a drawable.  <br/>    Author jlopez, Mar 9, 2015, no licence stated
+https://stackoverflow.com/questions/8642823/using-setimagedrawable-dynamically-to-set-image-in-an-imageview
