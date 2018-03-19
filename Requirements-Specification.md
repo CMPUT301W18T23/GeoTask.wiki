@@ -394,7 +394,7 @@
 | Preconditions | User is logged in, Main screen is displayed |
 | Postconditions | Task screen is displayed, task will have status bidding |
 | Trigger | Task requester selects edit option and changes status to bidding |
-| Basic Flow | 1. User selects the list of options <br> 2. User then selects the task requester option <br> 3. The user selects the task they wish to update to bidding <br> 4. Task screen is displayed, the user then selects edit <br> 5. Edit Task screen is displayed, the user then edits the task to bidding <br> 6. The task will now be shown to be bidding <br> |
+| Basic Flow | 1. User selects the list of options <br> 2. User then selects the task requester option <br> 3. The user selects the task they wish to update to bidding <br> 4. Task screen is displayed, the user then selects VIEW BIDS<br> 5. View bids screen is displayed, the user then click on the bid that was accepted <br> 6. The user click DELETE in the popup <br> 7. The user press the back button <br> 8. The task will now be shown to be bidding <br> |
 | Alternate Flows | N/A |
 
 ##### Scheduled Release Date
