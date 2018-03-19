@@ -7,11 +7,13 @@ https://stackoverflow.com/questions/4127725/how-can-i-remove-a-button-or-make-it
 https://stackoverflow.com/questions/6226699/how-to-make-text-view-clickable-in-android
 
 ## MenuActivity:
-##### on back prevents going to login 
+##### allows for user to use back button without closing app
 https://stackoverflow.com/questions/2354336/android-pressing-back-button-should-exit-the-app
 
 ##### FOR WISHLIST BUTTON LATER
 https://stackoverflow.com/questions/8244252/star-button-in-android
+#####  For editing the nav_header <br/>  Author Exaqt, April 18, 2016, no license stated
+https://stackoverflow.com/questions/36694263/how-to-change-navigation-header-widgets-value-dynamically
 
 ## Manifest:
 ##### - gets rid of history on apps that we dont need it on
@@ -37,3 +39,4 @@ https://stackoverflow.com/questions/11281952/listview-with-customized-row-layout
  https://stackoverflow.com/questions/11281952/listview-with-customized-row-layout-android
 #####   For setting a drawable.  <br/>    Author jlopez, Mar 9, 2015, no licence stated
 https://stackoverflow.com/questions/8642823/using-setimagedrawable-dynamically-to-set-image-in-an-imageview
+  
