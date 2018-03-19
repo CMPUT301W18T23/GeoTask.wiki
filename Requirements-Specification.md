@@ -394,7 +394,7 @@
 | Preconditions | User is logged in, Main screen is displayed |
 | Postconditions | Task screen is displayed, task will have status Accepted|
 | Trigger | Task requester selects the accepted bid and delete it |
-| Basic Flow | 1. Task screen is displayed, the user then selects VIEW BIDS<br> 2. View bids screen is displayed, the user then click on the bid that was accepted <br> 3. The user click DELETE in the popup <br> 4. The user press the back button <br> 9. The task will now be shown to be bidding <br> |
+| Basic Flow | 1. Task screen is displayed, the user then selects VIEW BIDS<br> 2. View bids screen is displayed, the user then click on the bid that was accepted <br> 3. The user click DELETE in the popup <br> 4. The user press the back button <br> 5. The task will now be shown to be bidding <br> |
 | Alternate Flows | N/A |
 
 ##### Scheduled Release Date
