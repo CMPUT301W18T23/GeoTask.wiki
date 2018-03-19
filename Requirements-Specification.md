@@ -22,7 +22,7 @@
 | Preconditions | Task requester has task details to post and the Main page is displayed |
 | Postconditions | The task that the requester inputs is now in the list of tasks that everyone can see in their all menu |
 | Trigger | Task requester selects the “Request New” option |
-| Basic Flow | 1. User selects the “Request New” option <br> 2. User enters task information <br> 3. User confirms the task entry. |
+| Basic Flow | 1. User opens the drawer menu and change to requester mode <br> | 2.User clicks on the "+" button <br> 2. User enters task information <br> 3. User confirms the task entry. |
 | Alternate Flows | [case doesn't confirm] <br> 3. User does not confirm task entry <br> 4. Return to step 2 <br>  [case cancel entry] <br> 3. User cancels their entry. <br>
 
 ##### Scheduled Release Date
@@ -37,7 +37,7 @@
 | Preconditions | User must be logged in and the Main screen is displayed |
 | Postconditions | User is viewing List of Assigned Tasks |
 | Trigger | User selects on Task Requester view |
-| Basic Flow | 1. User selects from the list of options <br> 2. User then selects on the Task Requester option. <br> 3. The users requested Task are then shown to the User. <br> |
+| Basic Flow | 1. User opens the drawer menu and selects from the list of options <br> 2. User then selects on the Task Requester option. <br> 3. The users requested Task are then shown to the User. <br> |
 | Alternate Flows | [case filter results] <br> 2. User then selects on the filter option. <br> 3. User then selects on the Task Requester option. <br> 4. The users filtered requested Task are then shown to the User. <br> |
 
 ##### Scheduled Release Date
@@ -54,8 +54,8 @@
 | Preconditions | A requester must be selecting a task that they have previously requested, and wish to delete it. The user is currently viewing the Task page for a task |
 | Postconditions | The selected task must be removed from the list of tasks |
 | Trigger | The delete option was selected by the requester |
-| Basic Flow | 1. The requester selects the delete option <br> 2. The requester is prompted with a “yes/no” <br> 3. The user selects yes <br> 4. The task is deleted <br> |
-| Alternate Flows | [case no deletion] <br>  3. The user selects no <br> 4. the task remains as it was before the trigger <br> |
+| Basic Flow | 1. The requester clicks the edit button <br> 2. The requester selects the delete option in the popup <br> 3. The task is deleted <br> |
+| Alternate Flows | [case no deletion] <br>  2. The user clicks outside of the popup <br> 3. the task remains as it was before the trigger <br> |
 
 ##### Scheduled Release Date
 [Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
@@ -70,7 +70,7 @@
 | Preconditions | User is Logged in and viewing the Main page |
 | Postconditions | User is on the Login Page  |
 | Trigger | User accesses the main menu then user uses on the logout button |
-| Basic Flow | 1. From the menu, the user selects the logout option <br> 2. User is logged out then directed to the login option <br> |
+| Basic Flow | 1. From the drawer menu, the user selects the logout option <br> 2. User is logged out then directed to the login option <br> |
 | Alternate Flows | N/A |
 
 ##### Scheduled Release Date
