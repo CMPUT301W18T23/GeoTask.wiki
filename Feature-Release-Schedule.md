@@ -1,3 +1,4 @@
+UPDATED RELEASE SCHEDULE: https://docs.google.com/spreadsheets/d/1134Vr5f0xB5TM1mgqcm4lCJehhB0zUotOKBMoH-KMy0/
 
 |Release 1|                              | Week 1        | Week 2        | Week 3        | Week 4        | Week 5        | 
 |--------:|------------------------------|---------------|---------------|---------------|---------------|---------------|
