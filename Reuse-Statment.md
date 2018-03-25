@@ -9,6 +9,8 @@ https://stackoverflow.com/questions/6226699/how-to-make-text-view-clickable-in-a
 ## MenuActivity:
 ##### allows for user to use back button without closing app
 https://stackoverflow.com/questions/2354336/android-pressing-back-button-should-exit-the-app
+##### bind service to activity
+https://www.concretepage.com/android/android-local-bound-service-example-with-binder-and-serviceconnection
 
 ##### FOR WISHLIST BUTTON LATER
 https://stackoverflow.com/questions/8244252/star-button-in-android
