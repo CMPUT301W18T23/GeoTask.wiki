@@ -28,11 +28,14 @@ https://developer.android.com/training/permissions/requesting.html
 ## LoginActivity:
 ##### Used for setting a ImageView to hold a PNG in the XML
 https://stackoverflow.com/questions/29047902/how-to-add-an-image-to-the-drawable-folder-in-android-studio
+##### Used regex to check if email is in a valid format
+https://stackoverflow.com/questions/8204680/java-regex-email
 
 ## RegisterActivity:
 ##### passing one object to another activity
 https://stackoverflow.com/questions/2736389/how-to-pass-an-object-from-one-activity-to-another-on-android
-
+##### Used regex to check if email is in a valid format
+https://stackoverflow.com/questions/8204680/java-regex-email
 
 ## BidArrayAdapter:
  ##### For use of RelativeLayout. <br/> Author Sajmon, Jul 1, 2012, no licence stated
