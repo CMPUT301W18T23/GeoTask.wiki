@@ -12,10 +12,15 @@ https://stackoverflow.com/questions/2354336/android-pressing-back-button-should-
 ##### bind service to activity
 https://www.concretepage.com/android/android-local-bound-service-example-with-binder-and-serviceconnection
 
-##### FOR WISHLIST BUTTON LATER
+##### reference for star btn
 https://stackoverflow.com/questions/8244252/star-button-in-android
 #####  For editing the nav_header <br/>  Author Exaqt, April 18, 2016, no license stated
 https://stackoverflow.com/questions/36694263/how-to-change-navigation-header-widgets-value-dynamically
+
+## FilterActivity:
+##### Used for the spinner
+https://www.tutorialspoint.com/android/android_spinner_control.htm <br>
+Author: TutorialsPoint, Date of access March 31, 2018 , no licence stated
 
 ## Manifest:
 ##### - gets rid of history on apps that we dont need it on
