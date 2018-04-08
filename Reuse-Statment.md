@@ -76,9 +76,9 @@ https://github.com/searchbox-io/Jest/tree/master/jest
 
 
 ## SelectPhotoActivity:
-#####used to open photo selector
+##### used to open photo selector
 https://blog.csdn.net/qq_26841579/article/details/72438318
 
-##PhotoAdapter + ViewPhotoAdapter:
+## PhotoAdapter + ViewPhotoAdapter:
 https://blog.csdn.net/qq_26841579/article/details/72438318
 
