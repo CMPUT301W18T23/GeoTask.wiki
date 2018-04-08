@@ -74,3 +74,11 @@ https://developer.android.com/training/testing/espresso/recipes.html
 ##### API documentation
 https://github.com/searchbox-io/Jest/tree/master/jest
 
+
+## SelectPhotoActivity:
+#####used to open photo selector
+https://blog.csdn.net/qq_26841579/article/details/72438318
+
+##PhotoAdapter and ViewPhotoAdapter:
+https://blog.csdn.net/qq_26841579/article/details/72438318
+
