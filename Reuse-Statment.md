@@ -79,6 +79,6 @@ https://github.com/searchbox-io/Jest/tree/master/jest
 #####used to open photo selector
 https://blog.csdn.net/qq_26841579/article/details/72438318
 
-##PhotoAdapter and ViewPhotoAdapter:
+##PhotoAdapter + ViewPhotoAdapter:
 https://blog.csdn.net/qq_26841579/article/details/72438318
 
