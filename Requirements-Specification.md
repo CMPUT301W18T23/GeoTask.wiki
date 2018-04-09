@@ -23,7 +23,7 @@
 | Postconditions | The task that the requester inputs is now in the list of tasks that everyone can see in their all menu |
 | Trigger | Task requester selects the “Request New” option |
 | Basic Flow | 1. User opens the drawer menu and change to requester mode <br> | 2.User clicks on the "+" button <br> 2. User enters task information <br> 3. User confirms the task entry. |
-| Alternate Flows | [case doesn't confirm] <br> 3. User does not confirm task entry <br> 4. Return to step 2 <br>  [case cancel entry] <br> 3. User cancels their entry. <br>
+| Alternate Flows | [case doesn't confirm] <br> 3. User does not confirm task entry <br> 4. Return to step 2 <br>  [case cancel entry] <br> 3. User cancels their entry. <br> [case add photo] 3. User selects add photo. <br> 4. User selects the photo from their system. <br> 5. User selects save. <br> 6. User confirms task entry. |
 
 ##### Scheduled Release Date
 [Week 3 (Mar. 5 - Mar. 11)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
@@ -54,8 +54,8 @@
 | Preconditions | A requester must be selecting a task that they have previously requested, and wish to delete it. The user is currently viewing the Task page for a task |
 | Postconditions | The selected task must be removed from the list of tasks |
 | Trigger | The delete option was selected by the requester |
-| Basic Flow | 1. The requester clicks the edit button <br> 2. The requester selects the delete option in the popup <br> 3. The task is deleted <br> |
-| Alternate Flows | [case no deletion] <br>  2. The user clicks outside of the popup <br> 3. the task remains as it was before the trigger <br> |
+| Basic Flow | 1. The requester selects a task they own <br> 2. The requester selects the delete option in the menu bar <br> 3. The task is deleted <br> |
+| Alternate Flows | [case no deletion] <br>  2. The user clicks outside of the confirmation <br> 3. the task remains as it was before the trigger <br> |
 
 ##### Scheduled Release Date
 [Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
