@@ -1,6 +1,9 @@
 ## AbstractGeoTaskActivity:
 ##### used to check network state:
 https://stackoverflow.com/questions/4238921/detect-whether-there-is-an-internet-connection-available-on-android
+##### used to convert bytearray to bitmap
+http://ramsandroid4all.blogspot.ca/2014/09/converting-byte-array-to-bitmap-in.html
+
 ## EditTaskActivity:
 ##### used for hiding button:
 https://stackoverflow.com/questions/4127725/how-can-i-remove-a-button-or-make-it-invisible-in-android
