@@ -377,9 +377,9 @@
 | Primary Actor | Task requester |
 | Preconditions | User is logged in, Main screen is displayed |
 | Postconditions | Task screen is displayed, task will have status completed  |
-| Trigger | Task requester selects edit option and changes status to completed |
-| Basic Flow | 1. User selects on the list of options <br> 2. User then selects on the task requester option <br> 3. The user selects the task they wish to update to completed <br> 4. Task screen is displayed, the user then selects edit <br> 5. Edit Task screen is displayed, the user then edits the task to completed <br> 6. The task will now be shown to be completed <br> |
-| Alternate Flows | N/A |
+| Trigger | Task requester selects the Done option and changes status to completed |
+| Basic Flow | 1. User selects on the list of options <br> 2. User then selects on the task requester option <br> 3. The user selects the task they wish to update to completed <br> 4. Task screen is displayed, the user then selects "Done" <br> 5. A popup is shown asking for confirmation <br> 6. The user confirms task completion <br> 7. The task will now be shown to be completed <br> |
+| Alternate Flows | [case not complete] <br> 6. The user clicks "back" in the popup" <br> 7. The task status is not changed |
 
 ##### Scheduled Release Date
 [Week 9 (Apr. 16 - Apr. 22)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
@@ -394,7 +394,7 @@
 | Preconditions | User is logged in, Main screen is displayed |
 | Postconditions | Task screen is displayed, task will have status Accepted|
 | Trigger | Task requester selects the accepted bid and delete it |
-| Basic Flow | 1. Task screen is displayed, the user then selects VIEW BIDS<br> 2. View bids screen is displayed, the user then click on the bid that was accepted <br> 3. The user click DELETE in the popup <br> 4. The user press the back button <br> 5. The task will now be shown to be bidding <br> |
+| Basic Flow | 1. Task screen is displayed for a task owned by the user <br> 2. The user selects "Not Complete" <br> 3. If the task has other bids, status will now show "bidded", otherwise, status will now show "requested" |
 | Alternate Flows | N/A |
 
 ##### Scheduled Release Date
