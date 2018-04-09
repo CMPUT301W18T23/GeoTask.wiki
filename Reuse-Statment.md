@@ -82,3 +82,6 @@ https://blog.csdn.net/qq_26841579/article/details/72438318
 ## PhotoAdapter + ViewPhotoAdapter:
 https://blog.csdn.net/qq_26841579/article/details/72438318
 
+## DistanceCalculator:
+https://www.geodatasource.com/developers/java
+The sample code is licensed under LGPLv3.
