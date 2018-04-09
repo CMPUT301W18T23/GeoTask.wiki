@@ -23,7 +23,7 @@
 | Postconditions | The task that the requester inputs is now in the list of tasks that everyone can see in their all menu |
 | Trigger | Task requester selects the “Request New” option |
 | Basic Flow | 1. User opens the drawer menu and change to requester mode <br> | 2.User clicks on the "+" button <br> 2. User enters task information <br> 3. User confirms the task entry. |
-| Alternate Flows | [case doesn't confirm] <br> 3. User does not confirm task entry <br> 4. Return to step 2 <br>  [case cancel entry] <br> 3. User cancels their entry. <br> [case add photo] 3. User selects add photo. <br> 4. User selects the photo from their system. <br> 5. User selects save. <br> 6. User confirms task entry. |
+| Alternate Flows | [case doesn't confirm] <br> 3. User does not confirm task entry <br> 4. Return to step 2 <br>  [case cancel entry] <br> 3. User cancels their entry. <br> [case add photo] <br> 3. User selects add photo. <br> 4. User selects the photo from their system. <br> 5. User selects save. <br> 6. User confirms task entry. |
 
 ##### Scheduled Release Date
 [Week 3 (Mar. 5 - Mar. 11)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
@@ -195,8 +195,8 @@
 | Preconditions | Main screen is displayed. |
 | Postconditions | Main screen is displayed, the user is viewing the list of tasks where the tasks contain all the keywords and have matching status to the one provided by the user. |
 | Trigger | The user selects the “filters” option. |
-| Basic Flow | 1. The user is viewing the task list <br> 2. The user opens the drawer <br> 3. The user selects the filters option <br> 4. Filter screen is displayed, the user enters they keywords they wish to filter the list for <br> 5. The user then selects a status to filter for <br> 6. The user applies the filter <br> 7. Main screen is displayed, The user is given a view of the list displayed with the correct filter <br> |
-| Alternate Flows | [case cancel filters] <br> 6. The user decides to cancel <br> 7. Main screen is displayed, the user returns to view the list which has not changed <br> |
+| Basic Flow | 1. The user is viewing the task list <br> 2. The user opens the drawer <br> 3. The user selects the filters option <br> 4. Filter screen is displayed, the user enters they keywords they wish to filter the list for <br> 5. The user then selects a status to filter for <br> 6. The user selects a range to filter for <br> 7. The user applies the filter <br> 8. Main screen is displayed, The user is given a view of the list displayed with the correct filter <br> |
+| Alternate Flows | [case cancel filters] <br> 7. The user decides to cancel <br> 8. Main screen is displayed, the user returns to view the list which has not changed <br> |
 
 ##### Scheduled Release Date
 [Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
@@ -228,8 +228,8 @@
 | Preconditions | Task detail screen is displayed |
 | Postconditions | Task detail screen is displayed, a notification is sent to the requester, the task appears in the providers list |
 | Trigger | The user chooses to add bid |
-| Basic Flow | 1. The user chooses to add bid <br> 2. The user is given a prompt to enter amount  <br> 3. User enters information <br> 4. Information is validated <br> 5. Internal information is updated <br> 6. Task detail is displayed <br> |
-| Alternate Flows | [case invalid input] <br> 4. Information is invalid <br> 5. A prompt is shown <br> 6. Return to step 3 <br> |
+| Basic Flow | 1. The user chooses to view the bid list <br> 2. The user chooses to add bid <br> 3. The user is given a prompt to enter amount <br> 4. User enters information <br> 5. Information is validated <br> 6. Internal information is updated <br> 7. Task detail is displayed <br> |
+| Alternate Flows | [case invalid input] <br> 5. Information is invalid <br> 6. A prompt is shown <br> 7. Return to step 3 <br> |
 
 ##### Scheduled Release Date
 [Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
@@ -245,7 +245,7 @@
 | Preconditions | BidList screen is displayed |
 | Postconditions | Task screen is displayed, the task no longer appears in the providers list, the bid no longer appears in the bids list |
 | Trigger | The user chooses to delete bid |
-| Basic Flow | 1. The user clicks on the bid to be deleted <br> 2. The user click on delete in the popup <br> | 3. The bid is deleted and no longer appears in the BidList screen <br>
+| Basic Flow | 1. The user clicks on the bid they own to be deleted <br> 2. The user click on delete in the popup <br> | 3. The bid is deleted and no longer appears in the BidList screen <br>
 | Alternate Flows | N/A |
 
 ##### Scheduled Release Date
@@ -346,8 +346,8 @@
 | Preconditions | User has a filter selected for showing only active tasks and is viewing the list |
 | Postconditions | Main screen is displayed |
 | Trigger | User selects Task Performer from list of options after having a filter that only shows active tasks applied |
-| Basic Flow | 1. User selects the list of options <br> 2. User then selects the filter option <br> 3. The user selects the active option <br> 4. The user then selects the Task provider option in the list of options <br> 5. The task performers active jobs are then shown <br> |
-| Alternate Flows | [case #nofilter] <br> Skip step 3. <br> |
+| Basic Flow | 1. User selects the list of options <br> 2. User then selects the "My Assigned" option from the drawer <br> 3. The task performers active jobs are then shown <br> |
+| Alternate Flows | <br> |
 
 ##### Scheduled Release Date
 [Week 6 (Mar. 26 - Apr. 01)](https://github.com/CMPUT301W18T23/GeoTask/wiki/Feature-Release-Schedule)
@@ -362,7 +362,7 @@
 | Preconditions | Main screen is displayed |
 | Postconditions | Main screen is displayed |
 | Trigger | User selects to change view |
-| Basic Flow | 1. User selects from the list of options <br> 2. User then selects on the requester view option <br> 3. The task requesters tasks will be shown <br> |
+| Basic Flow | 1. User selects from the list of options <br> 2. User then selects on the "My Assigned" option from the drawer <br> 3. The task requester's tasks which are assigned will be shown <br> |
 | Alternate Flows | 4. The task requester may filter the options which will alter the search results |
 
 ##### Scheduled Release Date
